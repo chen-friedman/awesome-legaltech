@@ -230,6 +230,7 @@
 
 | **Project** | **Primary Use** | **Target Users** | **Technical Level** |
 |-------------|-----------------|------------------|---------------------|
+| **[Agent Desk](https://github.com/yellowstake/agent-desk)** 🇺🇸 | [Check when to call or text a lead](https://yellowstake.com/tools/agent-desk) against cited federal and state rules | Insurance agents | ![Low](https://img.shields.io/badge/technical-low-green) |
 | **[docassemble](https://github.com/jhpyle/docassemble)** | Expert-system platform for guided interviews | Legal professionals | ![Medium](https://img.shields.io/badge/technical-medium-orange) |
 | **[AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine)** 🇺🇸 | Court-form automation toolkit | Court systems | ![Low](https://img.shields.io/badge/technical-low-green) |
 | **[python-docx-template](https://github.com/elapouya/python-docx-template)** | Jinja2-based template engine for generating Word legal documents | Developers | ![Low](https://img.shields.io/badge/technical-low-green) |
