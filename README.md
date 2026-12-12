@@ -132,6 +132,7 @@
 | **[AutoGen](https://github.com/microsoft/autogen)** | Microsoft’s multi-agent framework for orchestrating complex AI workflows | ⭐ 57k | CC-BY-4.0 |
 | **[CrewAI](https://github.com/crewAIInc/crewAI)** | Framework for orchestrating role-playing autonomous AI agents | ⭐ 48k | MIT |
 | **[Activepieces](https://github.com/activepieces/activepieces)** | Open-source no-code automation with MCP support and self-hosting | ⭐ 22k | — |
+| **[MCPMails](https://github.com/FlicLabs/mcpmails-mcp)** 🇺🇸 | Remote Streamable HTTP MCP server & Agent Skills for USPS Certified Mail with Electronic Return Receipt ($12.99), First-Class legal letters, MICR checks, and custom-domain email | — | MIT |
 
 ---
 
