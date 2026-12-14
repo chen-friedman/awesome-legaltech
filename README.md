@@ -237,6 +237,7 @@
 | **[Catala](https://github.com/CatalaLang/catala)** | Programming language for faithful statute implementation | Developers | ![High](https://img.shields.io/badge/technical-high-red) |
 | **[OpenFisca](https://github.com/openfisca/openfisca-core)** | Open legislation simulation engine — used by governments to model social laws | Govtech / Developers | ![High](https://img.shields.io/badge/technical-high-red) |
 | **[LEOS](https://code.europa.eu/leos/core)** 🇪🇺 | Legislative editing platform for AkomaNtoso XML format | EU institutions | ![Enterprise](https://img.shields.io/badge/maturity-enterprise-darkgreen) |
+| **[au-app-adm-checker](https://github.com/jeremy665/au-app-adm-checker)** 🇦🇺 | Deterministic Rules-as-Code CLI for Australian Privacy Act 1988 APP 1.7-1.9 ADM disclosure screening, clause drafting, and CSV governance registers | Legal Ops / Developers | ![Low](https://img.shields.io/badge/technical-low-green) |
 
 ---
 
