@@ -165,6 +165,7 @@
 | **[FreeEed](https://github.com/shmsoft/FreeEed)** | Complete eDiscovery processing (OCR, indexing, metadata) | Large-scale discovery | — |
 | **[FreeDiscovery](https://github.com/FreeDiscovery/FreeDiscovery)** | Information retrieval engine based on scikit-learn | Document analysis | — |
 | **[FOIAMachine](https://github.com/cirlabs/foiamachine)** 🇺🇸 | Manage and send FOIA requests with agency directory | Government transparency | — |
+| **[LegalBates](https://www.legalbates.com/)** 🌍 | Client-side browser-RAM PDF toolkit for Bates numbering, permanent flattened redaction, metadata stripping, and exhibit assembly (zero server uploads) | eDiscovery & court filing prep | – |
 
 ---
 
