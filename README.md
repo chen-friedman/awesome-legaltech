@@ -150,6 +150,8 @@
 | **[EUR-Lex SPARQL](https://eur-lex.europa.eu/content/help/data-reuse/sparql-endpoint.html)** 🇪🇺 | Official EU law SPARQL API — access all EU legislation and case law | European Union | ![API](https://img.shields.io/badge/API-available-green) |
 | **[Open Knesset](https://github.com/hasadna/Open-Knesset)** 🇮🇱 | Open data platform for Israeli Knesset legislative proceedings and members | Israel | ![Platform](https://img.shields.io/badge/type-platform-orange) |
 | **[OpenAlex](https://github.com/ourresearch/openalex-api-tutorials)** | Fully open catalog of 250M+ scholarly works including legal research | Global | ![API](https://img.shields.io/badge/API-available-green) |
+| **[Pasal.id](https://pasal.id)** 🇮🇩 | 200,000+ Indonesian national & regional regulations and Constitutional Court decisions with [hosted MCP server](https://github.com/Aturio/pasal-id-mcp) | Indonesia | ![API](https://img.shields.io/badge/API-available-green) |
+| **[Aturio Regional Law Readers](https://github.com/Aturio/aturio-readers)** 🇸🇬🇲🇾🇧🇳🇱🇰 | Open legislation and judgment readers ([laws.sg](https://laws.sg), [mylaw.my](https://mylaw.my), [bruneilaws.com](https://bruneilaws.com), [srilaws.com](https://srilaws.com)) with hosted MCP servers | SG, MY, BN, LK | ![API](https://img.shields.io/badge/API-available-green) |
 
 ---
 
