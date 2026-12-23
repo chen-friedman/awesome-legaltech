@@ -1,0 +1,4 @@
+# These pages work in a browser but reject automated checks.
+^https://law\.stanford\.edu/
+^https://www\.linkedin\.com/
+^https://github\.com/chen-friedman/awesome-legaltech/stargazers$
