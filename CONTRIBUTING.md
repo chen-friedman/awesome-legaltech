@@ -32,9 +32,11 @@ Thank you for helping to keep this list useful.
 
 Please keep descriptions factual, without marketing language, prices or star counts.
 
-## Checking links
+## Automatic checks
 
-Links are checked automatically on every pull request. To check them yourself, [install lychee](https://github.com/lycheeverse/lychee#installation) and run:
+Every pull request is checked for broken links, table format, order, counts, license and recent activity. Warnings do not block a pull request; a maintainer looks at them.
+
+To check links yourself, [install lychee](https://github.com/lycheeverse/lychee#installation) and run:
 
 ```bash
 lychee README.md README_HE.md CONTRIBUTING.md
