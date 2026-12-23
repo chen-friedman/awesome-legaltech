@@ -2,9 +2,9 @@
 
 <div align="center">
 
-### **האוסף המובחר של כלי טכנולוגיה משפטית ובינה מלאכותית בקוד פתוח**
+### **כלי טכנולוגיה משפטית ובינה מלאכותית בקוד פתוח**
 
-*הכלים הטובים ביותר שמוכנים לשימוש מסחרי, מאגרי נתונים וקהילות אנשי מקצוע במשפט ומפתחים*
+*כלים פתוחים, מאגרי נתונים וקהילות לאנשי מקצוע במשפט ולמפתחים*
 
 [![Legal Tech](https://img.shields.io/badge/Legal%20Tech-Open%20Source-blue?style=for-the-badge&logo=scale&logoColor=white)](https://github.com/topics/legal-tech)
 [![AI Powered](https://img.shields.io/badge/AI%20Powered-Legal%20Solutions-purple?style=for-the-badge&logo=brain&logoColor=white)](https://github.com/topics/legal-ai)
@@ -16,15 +16,14 @@
 
 ---
 
-## מה הופך את הרשימה הזו למיוחדת?
+## מה יש ברשימה
 
-**סטנדרטי איכות מחמירים** ← רק פרויקטים מתוחזקים ובשלים לשימוש מעשי עם אימוץ מוכח  
-**כיסוי משפטי עולמי** ← היקף בינלאומי עם סימון ברור לתחומי שיפוט (🇺🇸 🇪🇺 🇬🇧 🇩🇪 🇮🇳 🌍)  
-**כלים מנוסים בשטח** ← פתרונות אמיתיים שאנשי מקצוע במשפט משתמשים בהם בזרימות עבודה יומיומיות  
-**משאבי בינה מלאכותית מתקדמים** ← מאגרי נתונים, מדדי הערכה ומודלים שפותחו במיוחד ליישומים משפטיים  
-**קהילות משגשגות** ← קהילות פעילות המניעות חדשנות ופיתוח שיתופי  
+- **משפט תחילה:** כלים, נתונים ומודלים שנוצרו לעבודה משפטית, ולצידם פרק קצר אחד של אבני בניין כלליות
+- **רישיונות פתוחים:** הרישיון של כל כלי מופיע לצידו, כדי שתוכלו לבדוק אותו לפני השימוש
+- **היקף עולמי:** הרשומות מתויגות לפי תחום שיפוט
+- **סטטוס גלוי:** בכלים ותיקים ששווה לשמור מופיעה שנת ה-commit האחרון
 
-> **חדש לתחום Legal AI?** התחל עם [המדריך המהיר שלנו](#מדריך-מהיר) למטה!
+הכללה ברשימה אינה המלצה. פרויקטים רבים עדיין צעירים, ולכן כדאי לבדוק אותם לפני שימוש בתיקים אמיתיים.
 
 ---
 
@@ -32,25 +31,19 @@
 
 <div dir="rtl">
 
-| **ניווט מהיר** | **מספר** | **הטוב ביותר עבור** |
-|-----------------|-----------|---------------------|
-| [ספריות NLP ומודלי תחום](#ספריות-nlp-ומודלי-תחום) | 10 פרויקטים | עיבוד וניתוח טקסט |
-| [ניתוח חוזים ומסמכים מבוסס בינה מלאכותית](#ניתוח-חוזים-ומסמכים-מבוסס-בינה-מלאכותית) | 5 פלטפורמות | אינטליגנציה חוזית |
-| [תשתית RAG ו-AI](#תשתית-rag-ו-ai) | 8 כלים | בניית אפליקציות AI משפטיות |
-| [AI אגנטי ואוטומציה](#ai-אגנטי-ואוטומציה) | 5 כלים | סוכני AI ואוטומציית זרימות עבודה |
-| [מחקר משפטי ונתוני פסיקה/APIs](#מחקר-משפטי-ונתוני-פסיקהapis) | 9 משאבים | מחקר וציטוטים |
-| [גילוי אלקטרוני ותביעות](#גילוי-אלקטרוני-ותביעות) | 6 כלים | גילוי משפטי והערת מסמכים |
-| [זיהוי דיבור ותמלול](#זיהוי-דיבור-ותמלול) | 10 כלים | תמלול אודיו/וידאו |
-| [חתימה דיגיטלית ושיתוף](#חתימה-דיגיטלית-ושיתוף) | 5 פלטפורמות | חתימות דיגיטליות וויקי |
-| [ניהול מסמכים, OCR ו-PDF](#ניהול-מסמכים-ocr-ו-pdf) | 14 פתרונות | עיבוד מסמכים |
-| [הרכבת מסמכים וכללים כקוד](#הרכבת-מסמכים-וכללים-כקוד) | 7 פלטפורמות | אוטומציה וזרימות עבודה |
-| [כישורי סוכן AI לעבודה משפטית](#כישורי-סוכן-ai-לעבודה-משפטית) | 14 כישורים | אוטומציית AI משפטית |
-| [ניהול ידע](#ניהול-ידע) | 5 כלים | רשימות מחקר ו-PKM |
-| [מאגרי נתונים ומדדים](#מאגרי-נתונים-ומדדים) | 10 אוספים | אימון והערכה |
-| [אינטליגנציה מסמכים כללית](#אינטליגנציה-מסמכים-כללית-שימושית-למשפטי) | 6 כלים | הבנת מסמכים |
-| [למידה, קהילות ואוספים](#למידה-קהילות-ואוספים) | 6 קהילות | חינוך ורשתות |
-
-**סה"כ: יותר מ-120 משאבי Legal Tech איכותיים בקוד פתוח**
+| **נושא** | **רשומות** |
+|---|---|
+| [ניתוח חוזים ומסמכים](#ניתוח-חוזים-ומסמכים) | 7 |
+| [מחקר משפטי ונתוני פסיקה/APIs](#מחקר-משפטי-ונתוני-פסיקהapis) | 9 |
+| [שרתי MCP וסוכנים משפטיים](#שרתי-mcp-וסוכנים-משפטיים) | 4 |
+| [כישורי סוכן AI לעבודה משפטית](#כישורי-סוכן-ai-לעבודה-משפטית) | 16 |
+| [הרכבת מסמכים וכללים כקוד](#הרכבת-מסמכים-וכללים-כקוד) | 10 |
+| [חתימה דיגיטלית](#חתימה-דיגיטלית) | 4 |
+| [גילוי אלקטרוני ותביעות](#גילוי-אלקטרוני-ותביעות) | 4 |
+| [ספריות NLP ומודלים משפטיים](#ספריות-nlp-ומודלים-משפטיים) | 6 |
+| [מאגרי נתונים ומדדים](#מאגרי-נתונים-ומדדים) | 10 |
+| [אבני בניין כלליות](#אבני-בניין-כלליות) | 25 |
+| [למידה, קהילות ואוספים](#למידה-קהילות-ואוספים) | 6 |
 
 </div>
 
@@ -58,98 +51,27 @@
 
 ## מדריך מהיר
 
-### לאנשי מקצוע במשפט
-1. **התחל עם**: [ניתוח חוזים מבוסס בינה מלאכותית](#ניתוח-חוזים-ומסמכים-מבוסס-בינה-מלאכותית) לבדיקת מסמכים
-2. **כלי מחקר**: [מחקר משפטי ו-APIs של נתוני פסיקה](#מחקר-משפטי-ונתוני-פסיקהapis) לגילוי תקדימים
-3. **עיבוד מסמכים**: [ניהול מסמכים ו-OCR](#ניהול-מסמכים-ocr-ו-pdf) לדיגיטציה
-
-### למפתחים
-1. **התחל עם**: [ספריות NLP ומודלים](#ספריות-nlp-ומודלי-תחום) לעיבוד טקסט
-2. **נתוני אימון**: [מאגרי נתונים ומדדים](#מאגרי-נתונים-ומדדים) לפיתוח מודלים  
-3. **תשתית**: [אינטליגנציה מסמכים](#אינטליגנציה-מסמכים-כללית-שימושית-למשפטי) לצינורות עבודה
-
-### לארגונים
-1. **פתרונות אנטרפרייז**: [OpenContracts](https://github.com/JSv4/OpenContracts) לניתוח חוזים
-2. **זרימות עבודה מסמכים**: [docassemble](https://github.com/jhpyle/docassemble) לאוטומציה
-3. **ניהול תיקים**: [CourtListener](https://github.com/freelawproject/courtlistener) לנתונים משפטיים
+- **אנשי מקצוע במשפט:** התחילו ב[ניתוח חוזים ומסמכים](#ניתוח-חוזים-ומסמכים), ואז עברו ל[מחקר משפטי ונתוני פסיקה/APIs](#מחקר-משפטי-ונתוני-פסיקהapis)
+- **מפתחים:** התחילו ב[שרתי MCP וסוכנים משפטיים](#שרתי-mcp-וסוכנים-משפטיים), ב[מאגרי נתונים ומדדים](#מאגרי-נתונים-ומדדים) וב[אבני בניין כלליות](#אבני-בניין-כלליות)
+- **ארגונים:** בדקו את [OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) לניתוח מסמכים ואת [docassemble](https://github.com/jhpyle/docassemble) לטפסים מודרכים
 
 ---
 
-## ספריות NLP ומודלי תחום
+## ניתוח חוזים ומסמכים
 
-*כלים חיוניים לעיבוד והבנת טקסט משפטי עם מודלי שפה מתמחים*
-
-<div dir="rtl">
-
-| **פרויקט** | **התמחות** | **היקף** | **סטטוס** |
-|-------------|-------------|-----------|------------|
-| **[LexNLP](https://github.com/LexPredict/lexpredict-lexnlp)** | חילוץ מידע מטקסט משפטי לא מובנה (Python) | עולמי | ![Active](https://img.shields.io/badge/status-active-green) |
-| **[Blackstone](https://github.com/ICLRandD/Blackstone)** | צינור spaCy לעיבוד טקסט משפטי ארוך | עולמי | ![Active](https://img.shields.io/badge/status-active-green) |
-| **[LEGAL-BERT](https://huggingface.co/nlpaueb/legal-bert-base-uncased)** | וריאנטים מאומנים מראש של BERT לקורפוסים משפטיים | EU/עולמי | ![Stable](https://img.shields.io/badge/status-stable-blue) |
-| **[InLegalBERT](https://github.com/Law-AI/pretraining-bert)** 🇮🇳 | מודלים ומתכונים של BERT לקורפוסי חוק הודי | הודו | ![Active](https://img.shields.io/badge/status-active-green) |
-| **[CaseHOLD](https://github.com/reglab/casehold)** | משימות ובסיס לניתוח פסיקות | עולמי | ![Research](https://img.shields.io/badge/status-research-orange) |
-| **[LeXLMs](https://github.com/coastalcph/lexlms)** | קורפוסים ומשימות בדיקה למודלי שפה משפטיים | רב-לשוני | ![Research](https://img.shields.io/badge/status-research-orange) |
-| **[Legal-HeBERT](https://github.com/avichaychriqui/Legal-HeBERT)** 🇮🇱 | מודל BERT עבור תחומים משפטיים וחקיקתיים בעברית | ישראל | ![Research](https://img.shields.io/badge/status-research-orange) |
-| **[Hugging Face Transformers](https://github.com/huggingface/transformers)** | ערכת כלים אוניברסלית לכיוון עדין והרצת מודלי transformer על טקסט משפטי | עולמי | ![Active](https://img.shields.io/badge/status-active-green) |
-| **[spaCy](https://github.com/explosion/spaCy)** | ספריית NLP בחוזק תעשייתי, בסיס לצינורות NLP משפטיים רבים | עולמי | ![Active](https://img.shields.io/badge/status-active-green) |
-| **[Sentence Transformers](https://github.com/UKPLab/sentence-transformers)** | embeddings מתקדמים לחיפוש סמנטי משפטי | עולמי | ![Active](https://img.shields.io/badge/status-active-green) |
-
-</div>
-
----
-
-## ניתוח חוזים ומסמכים מבוסס בינה מלאכותית
-
-*פלטפורמות ברמת אנטרפרייז לניתוח חוזים אינטליגנטי והבנת מסמכים*
+*בדיקה, חילוץ מידע וסימון שינויים במסמכים משפטיים*
 
 <div dir="rtl">
 
-| **פרויקט** | **תכונות** | **הטוב ביותר עבור** | **בגרות** |
-|-------------|-------------|----------------------|------------|
-| **[OpenContracts](https://github.com/JSv4/OpenContracts)** | ניתוח מסמכים אנטרפרייז עם ניתוח מבוסס בינה מלאכותית (GPL-3) | ארגונים גדולים | ![Enterprise](https://img.shields.io/badge/maturity-enterprise-darkgreen) |
-| **[ContraxSuite](https://github.com/LexPredict/lexpredict-contraxsuite)** | פלטפורמת ניתוח חוזים ומסמכים מלאה (AGPL) | שימוש מסחרי | ![Production](https://img.shields.io/badge/maturity-production-green) |
-| **[LawGlance](https://github.com/lawglance/lawglance)** | עוזר משפטי בינה מלאכותית מבוסס RAG חינמי וקוד פתוח | עסקים קטנים ואנשים פרטיים | ![Community](https://img.shields.io/badge/maturity-community-blue) |
-| **[OpenEDGAR](https://github.com/LexPredict/openedgar)** 🇺🇸 | מסגרת למאגרי נתונים חיפושיים של EDGAR filings | ניירות ערך אמריקאיים | ![Stable](https://img.shields.io/badge/maturity-stable-lightblue) |
-| **[CUAD Tools](https://github.com/TheAtticusProject/cuad)** | קוד וממשקי נתונים להבנת חוזים | מחקר | ![Research](https://img.shields.io/badge/maturity-research-orange) |
-
-</div>
-
----
-
-## תשתית RAG ו-AI
-
-*תשתית חיונית לבניית אפליקציות בינה מלאכותית על מסמכים משפטיים*
-
-<div dir="rtl">
-
-| **פרויקט** | **תיאור** | **כוכבים** | **רישיון** |
-|-------------|-------------|-----------|------------|
-| **[Ollama](https://github.com/ollama/ollama)** | הרצת מודלי שפה גדולים באופן מקומי — חיוני למסמכים משפטיים חסויים | ⭐ 167k | MIT |
-| **[Open WebUI](https://github.com/open-webui/open-webui)** | ממשק ChatGPT מתארח עצמי למודלי שפה מקומיים ומרוחקים | ⭐ 130k | קוד פתוח |
-| **[LangChain](https://github.com/langchain-ai/langchain)** | פריימוורק לבניית אפליקציות עם מודלי שפה וצינורות RAG | ⭐ 133k | MIT |
-| **[LlamaIndex](https://github.com/run-llama/llama_index)** | פריימוורק נתונים לבניית אפליקציות LLM על מסמכים שלך | ⭐ 48k | MIT |
-| **[Haystack](https://github.com/deepset-ai/haystack)** | פריימוורק NLP לרמת ייצור לחיפוש מסמכים וצינורות QA | ⭐ 25k | Apache-2.0 |
-| **[Qdrant](https://github.com/qdrant/qdrant)** | מסד נתונים וקטורי בביצועים גבוהים לחיפוש סמנטי | ⭐ 30k | Apache-2.0 |
-| **[Chroma](https://github.com/chroma-core/chroma)** | מסד נתונים וקטורי קוד-פתוח ילידי-AI | ⭐ 27k | Apache-2.0 |
-| **[pgvector](https://github.com/pgvector/pgvector)** | הרחבת חיפוש דמיון וקטורי ל-PostgreSQL | ⭐ 21k | קוד פתוח |
-
-</div>
-
----
-
-## AI אגנטי ואוטומציה
-
-*כלים לבניית סוכני AI ואוטומציית זרימות עבודה משפטיות*
-
-<div dir="rtl">
-
-| **פרויקט** | **תיאור** | **כוכבים** | **רישיון** |
-|-------------|-------------|-----------|------------|
-| **[n8n](https://github.com/n8n-io/n8n)** | פלטפורמת אוטומציה עם 400+ אינטגרציות | ⭐ 183k | קוד פתוח |
-| **[Browser Use](https://github.com/browser-use/browser-use)** | סוכני AI השולטים בדפדפן לאוטומציה של מחקר משפטי מבוסס רשת | ⭐ 86k | MIT |
-| **[AutoGen](https://github.com/microsoft/autogen)** | פריימוורק רב-סוכנים של מיקרוסופט לתזמור תהליכי AI | ⭐ 57k | CC-BY-4.0 |
-| **[CrewAI](https://github.com/crewAIInc/crewAI)** | פריימוורק לתזמור סוכני AI אוטונומיים עם תפקידים | ⭐ 48k | MIT |
-| **[Activepieces](https://github.com/activepieces/activepieces)** | כלי אוטומציה ללא קוד קוד-פתוח עם אירוח עצמי | ⭐ 22k | קוד פתוח |
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[Adeu](https://github.com/dealfluence/adeu)** | מאפשר לסוכני AI לערוך קובצי DOCX כשינויים במעקב של Word (שרת MCP וערכות פיתוח) | עולמי | MIT |
+| **[AI WorkDeck](https://github.com/AI-WorkDeck/aiworkdeck)** | סביבת עבודה שולחנית לפי תיקים, שבה עריכות AI מוצגות כשינויים במעקב ב-Word לאישור המשתמש | עולמי | AGPL-3.0 |
+| **[ContextGem](https://github.com/shcherbak-ai/contextgem)** | ספרייה לחילוץ מידע מובנה מחוזים וממסמכים אחרים, עם הפניות למקור | עולמי | Apache-2.0 |
+| **[Docxodus](https://github.com/JSv4/Docxodus)** | מנוע להצגה, לעריכה, להשוואה ולסימון שינויים בקובצי DOCX מתוך .NET, הדפדפן, Python או MCP | עולמי | MIT |
+| **[LawGlance](https://github.com/lawglance/lawglance)** | עוזר משפטי מבוסס RAG | עולמי | Apache-2.0 |
+| **[Mike](https://github.com/open-legal-products/mike)** | סביבת עבודה משפטית מבוססת AI לאירוח עצמי: בדיקת מסמכים, ניסוח, מחקר פסיקה אמריקאית ותוסף ל-Word | עולמי | MIT |
+| **[OpenContracts](https://github.com/Open-Source-Legal/OpenContracts)** | פלטפורמה לתיוג, לניתוח ולתשאול של אוספי מסמכים משפטיים | עולמי | MIT |
 
 </div>
 
@@ -157,128 +79,38 @@
 
 ## מחקר משפטי ונתוני פסיקה/APIs
 
-*מאגרי נתונים ו-APIs מקיפים למחקר משפטי וגילוי פסיקה*
+*חקיקה, פסיקה והכלים לעבודה איתן*
 
 <div dir="rtl">
 
-| **פרויקט** | **כיסוי** | **שיפוט** | **גישה ל-API** |
-|-------------|-----------|------------|----------------|
-| **[CourtListener](https://github.com/freelawproject/courtlistener)** 🇺🇸 | פלטפורמה מרכזית לנתונים ומחקר משפטי | ארצות הברית | ![API](https://img.shields.io/badge/API-available-green) |
-| **[Juriscraper](https://github.com/freelawproject/juriscraper)** 🇺🇸 | מגרדים לחוות דעת, טיעונים בעל פה, תוכן PACER | ארצות הברית | ![Tools](https://img.shields.io/badge/type-tools-blue) |
-| **[Eyecite](https://github.com/freelawproject/eyecite)** 🇺🇸 | חולץ מהיר ויעיל לציטוטים משפטיים | ארצות הברית | ![Library](https://img.shields.io/badge/type-library-purple) |
-| **[Caselaw Access Project](https://lil.law.harvard.edu/our-work/caselaw-access-project/)** 🇺🇸 | יותר מ-6.7 מיליון החלטות בית משפט אמריקאי עם API | ארצות הברית | ![API](https://img.shields.io/badge/API-available-green) |
-| **[UK National Archives](https://nationalarchives.github.io/ds-find-caselaw-docs/public/)** 🇬🇧 | API ציבורי לפסקי דין בריטיים | בריטניה | ![API](https://img.shields.io/badge/API-available-green) |
-| **[Open Legal Data](https://github.com/openlegaldata/oldp)** 🇩🇪 | פלטפורמה ו-API לנתונים משפטיים גרמניים | גרמניה | ![Platform](https://img.shields.io/badge/type-platform-orange) |
-| **[Open Knesset](https://github.com/hasadna/Open-Knesset)** 🇮🇱 | פלטפורמת נתונים פתוחה להליכי כנסת ישראל | ישראל | ![Platform](https://img.shields.io/badge/type-platform-orange) |
-| **[OpenAlex](https://github.com/ourresearch/openalex-api-tutorials)** | קטלוג פתוח לחלוטין של עבודות אקדמיות | עולמי | ![API](https://img.shields.io/badge/API-available-green) |
-| **[EUR-Lex SPARQL](https://eur-lex.europa.eu/sparql)** 🇪🇺 | גישה SPARQL לחקיקת האיחוד האירופי | EU | ![API](https://img.shields.io/badge/API-available-green) |
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[Caselaw Access Project](https://lil.law.harvard.edu/our-work/caselaw-access-project/)** 🇺🇸 | יותר מ-6.7 מיליון החלטות של בתי משפט בארצות הברית | ארצות הברית | נתונים ציבוריים |
+| **[CourtListener](https://github.com/freelawproject/courtlistener)** 🇺🇸 | ארכיון חיפוש של פסקי דין, תיקים וטיעונים בעל פה, כולל API | ארצות הברית | AGPL-3.0 |
+| **[EUR-Lex SPARQL](https://eur-lex.europa.eu/content/help/data-reuse/sparql-endpoint.html)** 🇪🇺 | גישת SPARQL רשמית לחקיקה ולפסיקה של האיחוד האירופי | האיחוד האירופי | נתונים ציבוריים |
+| **[Eyecite](https://github.com/freelawproject/eyecite)** 🇺🇸 | חילוץ מהיר של אזכורים משפטיים | ארצות הברית | BSD-2-Clause |
+| **[Global Law](https://github.com/lexifina/global-law)** 🌍 | חקיקה ופסיקה מתחומי שיפוט רבים כהיסטוריית Git מתוארכת | עולמי | CC0-1.0 (הכלים); נוסחי החוק משתנים |
+| **[Juriscraper](https://github.com/freelawproject/juriscraper)** 🇺🇸 | כלי גריפה לפסקי דין, לטיעונים בעל פה ולתוכן PACER | ארצות הברית | BSD-2-Clause |
+| **[Knesset Data Pipelines](https://github.com/hasadna/knesset-data-pipelines)** 🇮🇱 | נתונים פתוחים על פעילות הכנסת; הפרויקט הממשיך של Open Knesset שהועבר לארכיון | ישראל | MIT |
+| **[Open Legal Data](https://github.com/openlegaldata/oldp)** 🇩🇪 | פלטפורמה ו-API לנתונים משפטיים גרמניים | גרמניה | MIT |
+| **[UK National Archives](https://nationalarchives.github.io/ds-find-caselaw-docs/public)** 🇬🇧 | API ציבורי לפסקי דין בריטיים | בריטניה | נתונים ציבוריים |
 
 </div>
 
 ---
 
-## גילוי אלקטרוני ותביעות
+## שרתי MCP וסוכנים משפטיים
 
-*כלים מתמחים לגילוי משפטי, בדיקת מסמכים ותמיכה בתביעות*
-
-<div dir="rtl">
-
-| **פרויקט** | **יכולות** | **מקרה שימוש** | **רישיון** |
-|-------------|-------------|------------------|------------|
-| **[FreeEed](https://github.com/shmsoft/FreeEed)** | עיבוד eDiscovery מלא (OCR, אינדקס, מטאדאטה) | גילוי בקנה מידה גדול | ![Open Source](https://img.shields.io/badge/license-Apache-blue) |
-| **[FreeDiscovery](https://github.com/FreeDiscovery/FreeDiscovery)** | מנוע איחזור מידע מבוסס scikit-learn | ניתוח מסמכים | ![Open Source](https://img.shields.io/badge/license-BSD-green) |
-| **[FOIAMachine](https://github.com/cirlabs/foiamachine)** 🇺🇸 | ניהול ושליחת בקשות FOIA עם ספריית סוכנויות | שקיפות ממשלתית | ![Open Source](https://img.shields.io/badge/license-MIT-lightblue) |
-| **[Label Studio](https://github.com/HumanSignal/label-studio)** | פלטפורמת תיוג נתונים קוד-פתוח להערת מסמכים משפטיים | כל הגדלים | ![Open Source](https://img.shields.io/badge/license-Apache-blue) |
-| **[doccano](https://github.com/doccano/doccano)** | כלי הערת טקסט לנתוני אימון NLP מקורפוסים משפטיים | מחקר/ייצור | ![Open Source](https://img.shields.io/badge/license-MIT-lightblue) |
-| **[Apache Tika](https://github.com/apache/tika)** | ערכת ניתוח תוכן המזהה 1000+ סוגי קבצים לצורכי eDiscovery | כל גדלי ארגון | ![Open Source](https://img.shields.io/badge/license-Apache-blue) |
-
-</div>
-
----
-
-## זיהוי דיבור ותמלול
-
-*כלים חיוניים להמרת אודיו/וידאו לטקסט בזרימות עבודה משפטיות*
+*חיבור עוזרי AI למקורות ולתהליכי עבודה משפטיים*
 
 <div dir="rtl">
 
-| **פרויקט** | **התמחות** | **ביצועים** | **מקרה שימוש** |
-|-------------|-------------|---------------|-----------------|
-| **[Whisper](https://github.com/openai/whisper)** | זיהוי דיבור כללי של OpenAI | ![High](https://img.shields.io/badge/accuracy-high-green) | תמלול רב-לשוני |
-| **[WhisperX](https://github.com/m-bain/whisperX)** | ASR מהיר עם תזמוני מילים וזיהוי דוברים | ![Ultra Fast](https://img.shields.io/badge/speed-70x_realtime-brightgreen) | זיהוי דוברים |
-| **[faster-whisper](https://github.com/guillaumekln/faster-whisper)** | יישום Whisper מותאם | ![Fast](https://img.shields.io/badge/performance-fast-green) | תמלול יעיל |
-| **[insanely-fast-whisper](https://github.com/Vaibhavs10/insanely-fast-whisper)** | יישום Whisper מהיר במיוחד | ![Insane](https://img.shields.io/badge/speed-insane-brightgreen) | עיבוד באצווה |
-| **[WhisperLiveKit](https://github.com/QuentinFuxa/WhisperLiveKit)** | זיהוי דיבור בזמן אמת עם Whisper | ![Real-time](https://img.shields.io/badge/mode-realtime-blue) | תמלול חי |
-| **[whisper-diarization](https://github.com/MahmoudAshraf97/whisper-diarization)** | זיהוי דוברים עם Whisper | ![Specialized](https://img.shields.io/badge/focus-diarization-orange) | זיהוי דוברים מרובים |
-| **[Vibe](https://github.com/thewh1teagle/vibe)** | אפליקציית תמלול שולחן עבודה עם Whisper | ![Desktop](https://img.shields.io/badge/platform-desktop-lightblue) | תמלול בעצמי |
-| **[Scriberr](https://github.com/rishikanthc/Scriberr)** | כלי תמלול ורישום הערות | ![Notes](https://img.shields.io/badge/feature-notes-purple) | תמלול פגישות |
-| **[hebrew_whisper](https://github.com/ShmuelRonen/hebrew_whisper)** 🇮🇱 | ממשק גרפי לתמלול עברית באמצעות מודלי Whisper של ivrit.ai | ![Hebrew](https://img.shields.io/badge/language-Hebrew-blue) | תמלול משפטי בעברית |
-| **[ivrit.ai Whisper Turbo](https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ct2)** 🇮🇱 | מודל Whisper עברית מותאם עם 388 שעות נתוני אימון | ![Optimized](https://img.shields.io/badge/performance-optimized-green) | זיהוי דיבור עברית |
-
-</div>
-
----
-
-## חתימה דיגיטלית ושיתוף
-
-*פלטפורמות לחתימה דיגיטלית על מסמכים ותיעוד שיתופי*
-
-<div dir="rtl">
-
-| **פרויקט** | **שימוש ראשי** | **הטוב ביותר עבור** | **רישיון** |
-|-------------|-----------------|----------------------|------------|
-| **[Documenso](https://github.com/documenso/documenso)** | אלטרנטיבת קוד פתוח ל-DocuSign | חתימות דיגיטליות | ![AGPL](https://img.shields.io/badge/license-AGPL-blue) |
-| **[DocuSeal](https://github.com/docusealco/docuseal)** | פלטפורמת מילוי וחתימה על מסמכים | טפסי PDF וחתימות | ![AGPL](https://img.shields.io/badge/license-AGPL-blue) |
-| **[Docmost](https://github.com/docmost/docmost)** | תוכנת ויקי ותיעוד שיתופית | תיעוד צוותי | ![AGPL](https://img.shields.io/badge/license-AGPL-blue) |
-| **[Notesnook](https://github.com/streetwriters/notesnook)** | אפליקציית פתקים קוד-פתוח מוצפנת מקצה לקצה | אבטחת מידע רגיש | ![GPL-3](https://img.shields.io/badge/license-GPL--3-purple) |
-| **[OpenSign](https://github.com/OpenSignLabs/OpenSign)** | אלטרנטיבת DocuSign קוד-פתוח עם אירוח עצמי | חתימות אלקטרוניות | ![Open Source](https://img.shields.io/badge/license-Open_Source-lightblue) |
-
-</div>
-
----
-
-## ניהול מסמכים, OCR ו-PDF
-
-*כלים חיוניים לדיגיטציה, ניהול ועיבוד זרימות עבודה של מסמכים*
-
-<div dir="rtl">
-
-| **פרויקט** | **פונקציה מרכזית** | **ביצועים** | **תכונות מיוחדות** |
-|-------------|-------------------|--------------|---------------------|
-| **[paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** | מערכת ניהול מסמכים מארחת עצמית | ![High](https://img.shields.io/badge/performance-high-green) | ארכיון חיפושי, תיוג בינה מלאכותית |
-| **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** | ארגז כלים PDF מבוסס רשת מקומי | ![Fast](https://img.shields.io/badge/performance-fast-brightgreen) | פיצול/מיזוג/המרה/אופטימיזציה |
-| **[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)** | הוספת שכבת טקסט OCR ל-PDFs סרוקים | ![Reliable](https://img.shields.io/badge/performance-reliable-blue) | יציאת PDF/A חיפושית |
-| **[Paperless-AI](https://github.com/clusterzx/paperless-ai)** | תוסף בינה מלאכותית ל-paperless-ngx | ![Smart](https://img.shields.io/badge/performance-smart-purple) | חיפוש סמנטי, סיווג אוטומטי |
-| **[paperless-gpt](https://github.com/icereed/paperless-gpt)** | אינטגרציית ChatGPT ל-paperless-ngx | ![AI](https://img.shields.io/badge/feature-AI_chat-orange) | שאלות ותשובות מסמכים, סיוע בינה מלאכותית |
-| **[Tesseract](https://github.com/tesseract-ocr/tesseract)** | מנוע OCR תקן תעשייתי | ![Standard](https://img.shields.io/badge/status-industry_standard-darkgreen) | זיהוי טקסט, 100+ שפות |
-| **[EasyOCR](https://github.com/JaidedAI/EasyOCR)** | OCR מוכן לשימוש עם 80+ שפות | ![Easy](https://img.shields.io/badge/usability-easy-brightgreen) | חילוץ טקסט מהיר |
-| **[markitdown](https://github.com/microsoft/markitdown)** | המרת מסמכים ל-Markdown | ![Convert](https://img.shields.io/badge/feature-conversion-lightblue) | PDF/DOCX/PPTX ל-Markdown |
-| **[ExifTool](https://github.com/exiftool/exiftool)** | קריאה/כתיבה של מטאדאטה בקבצים | ![Metadata](https://img.shields.io/badge/focus-metadata-purple) | ניתוח ראיות דיגיטליות |
-| **[Docling](https://github.com/docling-project/docling)** | ניתוח מסמכים מודרני PDF/DOCX/PPTX/HTML | ![Modern](https://img.shields.io/badge/approach-modern-lightgreen) | ניתוח ל-RAG |
-| **[Unstructured](https://github.com/Unstructured-IO/unstructured)** | עיבוד מקדים לצינורות RAG | ![Versatile](https://img.shields.io/badge/type-versatile-blue) | הכנת נתונים ל-AI |
-| **[GROBID](https://github.com/kermitt2/grobid)** | חילוץ מבנה מסמכים אקדמיים באמצעות למידת מכונה | ![High](https://img.shields.io/badge/accuracy-high-green) | מחקר |
-| **[Nougat](https://github.com/facebookresearch/nougat)** | OCR עצבי ל-PDFs אקדמיים | ![Specialized](https://img.shields.io/badge/focus-specialized-orange) | PDFs אקדמיים |
-| **[Marker](https://github.com/datalab-to/marker)** | המרה מהירה של PDF ל-Markdown | ![Fast](https://img.shields.io/badge/speed-fast-brightgreen) | הכנת מסמכים |
-
-</div>
-
----
-
-## הרכבת מסמכים וכללים כקוד
-
-*פלטפורמות לאוטומציה של יצירת מסמכים משפטיים ויישום היגיון משפטי*
-
-<div dir="rtl">
-
-| **פרויקט** | **שימוש ראשי** | **משתמשי יעד** | **רמה טכנית** |
-|-------------|-----------------|-----------------|----------------|
-| **[docassemble](https://github.com/jhpyle/docassemble)** | מערכת מומחים לניהול ראיונות מובנים | אנשי מקצוע במשפט | ![Medium](https://img.shields.io/badge/technical-medium-orange) |
-| **[AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine)** 🇺🇸 | ערכת כלים לאוטומציה של טפסי בית משפט | מערכות בית משפט | ![Low](https://img.shields.io/badge/technical-low-green) |
-| **[Blawx](https://github.com/Lexpedite/blawx)** | סביבת כללים כקוד ויזואלית | טכנולוגים משפטיים | ![High](https://img.shields.io/badge/technical-high-red) |
-| **[Catala](https://github.com/CatalaLang/catala)** | שפת תכנות ליישום נאמן של חוקים | מפתחים | ![High](https://img.shields.io/badge/technical-high-red) |
-| **[LEOS](https://code.europa.eu/leos/core)** 🇪🇺 | פלטפורמת עריכת חקיקה לפורמט AkomaNtoso XML | מוסדות האיחוד האירופי | ![Enterprise](https://img.shields.io/badge/maturity-enterprise-darkgreen) |
-| **[python-docx-template](https://github.com/elapouya/python-docx-template)** | מנוע תבניות מבוסס Jinja2 ליצירת מסמכי Word | מפתחים | ![Stable](https://img.shields.io/badge/maturity-stable-lightblue) |
-| **[OpenFisca](https://github.com/openfisca/openfisca-core)** | מנוע סימולציית חקיקה פתוח — בשימוש ממשלות | ממשלות/מחקר | ![Production](https://img.shields.io/badge/maturity-production-green) |
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[contract-ops-mcp](https://github.com/DrBaher/contract-ops-mcp)** | חושף לסוכני AI תשעה כלי חוזים מקומיים: חילוץ, ניסוח, בדיקה, השוואה ועוד | עולמי | MIT |
+| **[intake-triage-mcp](https://github.com/granolacowboy/intake-triage-mcp)** | מיון פניות משפטיות דטרמיניסטי: איתור תחום עיסוק, חסם לבדיקת ניגוד עניינים וסביבת הערכה | עולמי | Apache-2.0 |
+| **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** 🇰🇷 | חקיקה, פסיקה ותקנות של קוריאה, כולל אימות אזכורים מול המקור הרשמי | דרום קוריאה | MIT |
+| **[OpenCaseLaw](https://github.com/jonashertner/opencaselaw)** 🇨🇭 | פסיקה וחקיקה שווייצרית עם גרף אזכורים, דרך MCP, REST והורדה מרוכזת | שווייץ | MIT; הנתונים CC0 |
 
 </div>
 
@@ -286,61 +118,139 @@
 
 ## כישורי סוכן AI לעבודה משפטית
 
-*כישורים בקוד פתוח שמלמדים סוכני AI (Claude ועוד) לבצע משימות משפטיות מתמחות — מבדיקת חוזים ועד בדיקות ציות*
+*מערכי הוראות שסוכני AI טוענים כדי לבצע משימות משפטיות*
 
-> **מה זה Agent Skills?** כישורים הם מערכי הוראות שסוכני AI טוענים בצורה דינמית כדי לבצע משימות מתמחות. למידע נוסף ולרשימה המלאה בקרו ב-[lawcal.ai/resources/skills](https://lawcal.ai/resources/skills).
+> מידע נוסף על Agent Skills: [lawcal.ai/resources/skills](https://lawcal.ai/resources/skills).
 
-### כישורים משפטיים ספציפיים
-
-*מתוך [![](https://img.shields.io/github/stars/anthropics/knowledge-work-plugins?style=social)](https://github.com/anthropics/knowledge-work-plugins) — ברישיון Apache-2.0*
+### חבילות כישורים
 
 <div dir="rtl">
 
-| **כישור** | **מה הוא עושה** | **מקור** |
-|-----------|------------------|----------|
-| **[legal-risk-assessment](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment)** | מטריצת סיכונים חומרה × סבירות עם קריטריוני הסלמה | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[review-contract](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract)** | בדיקת חוזה מול playbook משא ומתן; מייצר שינויי נוסח | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[triage-nda](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda)** | מיון NDA מהיר → ניתוב ירוק / צהוב / אדום | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[compliance-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/compliance-check)** | מזהה רגולציות רלוונטיות ואישורים נדרשים | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[compliance-tracking](https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/compliance-tracking)** | בדיקת GDPR/CCPA/DPA, בקשות נושאי מידע, ניטור רגולטורי | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[legal-response](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-response)** | תגובות תבניתיות להקפאות ליטיגציה, צווים, בקשות מידע | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[vendor-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check)** | תצוגה מאוחדת של הסכמי ספקים + מעקב דדליינים | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[signature-request](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/signature-request)** | רשימת בדיקה טרום-חתימה + ניתוב חתימה אלקטרונית | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[brief](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief)** | תדריך משפטי יומי חוצה אימייל, יומן וחוזים | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
-| **[meeting-briefing](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/meeting-briefing)** | תדריך מובנה טרום-פגישה למשא ומתן/בדיקות ציות | [GitHub](https://github.com/anthropics/knowledge-work-plugins) |
+| **כישור** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[Claude for Legal](https://github.com/anthropics/claude-for-legal)** | תוספים, סוכנים ומחברים לפי תחום עיסוק: מסחרי, פרטיות, עבודה, ליטיגציה, קניין רוחני ועוד | עולמי | Apache-2.0 |
+
+</div>
+
+### כישורים משפטיים ספציפיים
+
+*מתוך [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) — ברישיון Apache-2.0*
+
+<div dir="rtl">
+
+| **כישור** | **מה הוא עושה** |
+|---|---|
+| **[legal-risk-assessment](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment)** | מטריצת סיכונים חומרה × סבירות עם קריטריוני הסלמה |
+| **[review-contract](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract)** | בדיקת חוזה מול playbook משא ומתן; מייצר שינויי נוסח |
+| **[triage-nda](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda)** | מיון NDA מהיר → ניתוב ירוק / צהוב / אדום |
+| **[compliance-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/compliance-check)** | מזהה רגולציות רלוונטיות ואישורים נדרשים |
+| **[compliance-tracking](https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/compliance-tracking)** | בדיקת GDPR/CCPA/DPA, בקשות נושאי מידע, ניטור רגולטורי |
+| **[legal-response](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-response)** | תגובות תבניתיות להקפאות ליטיגציה, צווים, בקשות מידע |
+| **[vendor-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check)** | תצוגה מאוחדת של הסכמי ספקים + מעקב דדליינים |
+| **[signature-request](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/signature-request)** | רשימת בדיקה טרום-חתימה + ניתוב חתימה אלקטרונית |
+| **[brief](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief)** | תדריך משפטי יומי חוצה אימייל, יומן וחוזים |
+| **[meeting-briefing](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/meeting-briefing)** | תדריך מובנה טרום-פגישה למשא ומתן/בדיקות ציות |
+
+</div>
+
+### כישורים לפי תחום שיפוט
+
+<div dir="rtl">
+
+| **כישור** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[direito-familiar-imobiliario](https://github.com/maiconfuhr/direito-familiar-imobiliario)** 🇧🇷 | מדריך להדיוטות בהסדרת נכסים, גירושין וירושה בברזיל (בפורטוגזית; הדין נכון למאי 2026) | ברזיל | MIT |
 
 </div>
 
 ### כישורי עיבוד מסמכים
 
-*מתוך [![](https://img.shields.io/github/stars/anthropics/skills?style=social)](https://github.com/anthropics/skills) — מפעילים את יכולות המסמכים המובנות של Claude*
+*מתוך [anthropics/skills](https://github.com/anthropics/skills)*
 
 <div dir="rtl">
 
-| **כישור** | **מה הוא עושה** | **מקור** |
-|-----------|------------------|----------|
-| **[pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** | חילוץ טקסט/טבלאות, יצירה, מיזוג/פיצול ומילוי טפסי PDF | [GitHub](https://github.com/anthropics/skills) |
-| **[docx](https://github.com/anthropics/skills/tree/main/skills/docx)** | יצירה, קריאה, עריכת מסמכי Word עם עיצוב ותבניות | [GitHub](https://github.com/anthropics/skills) |
-| **[pptx](https://github.com/anthropics/skills/tree/main/skills/pptx)** | יצירה ועריכה של מצגות PowerPoint באופן תכנותי | [GitHub](https://github.com/anthropics/skills) |
-| **[xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)** | יצירה, עריכה וניתוח גיליונות אלקטרוניים עם נוסחאות ותרשימים | [GitHub](https://github.com/anthropics/skills) |
+| **כישור** | **מה הוא עושה** |
+|---|---|
+| **[pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** | חילוץ טקסט/טבלאות, יצירה, מיזוג/פיצול ומילוי טפסי PDF |
+| **[docx](https://github.com/anthropics/skills/tree/main/skills/docx)** | יצירה, קריאה, עריכת מסמכי Word עם עיצוב ותבניות |
+| **[pptx](https://github.com/anthropics/skills/tree/main/skills/pptx)** | יצירה ועריכה של מצגות PowerPoint באופן תכנותי |
+| **[xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)** | יצירה, עריכה וניתוח גיליונות אלקטרוניים עם נוסחאות ותרשימים |
 
 </div>
 
 ---
 
-## ניהול ידע
+## הרכבת מסמכים וכללים כקוד
 
-*כלים לניהול ידע, מחקר ורשימות אישיות — פופולריים בקרב עורכי דין ואנשי מקצוע*
+*יצירת מסמכים משפטיים וביטוי של היגיון משפטי כקוד*
 
 <div dir="rtl">
 
-| **פרויקט** | **תיאור** | **כוכבים** | **רישיון** |
-|-------------|-------------|-----------|------------|
-| **[AFFiNE](https://github.com/toeverything/AFFiNE)** | סביבת עבודה All-in-one המשלבת מסמכים, לוח לבן ומסד נתונים | ⭐ 67k | קוד פתוח |
-| **[Memos](https://github.com/usememos/memos)** | מרכז תזכירים קל ומאורח עצמית לרישום מהיר | ⭐ 59k | MIT |
-| **[SiYuan](https://github.com/siyuan-note/siyuan)** | מערכת ניהול ידע אישית מאורחת עצמית עם הצפנה מלאה | ⭐ 42k | AGPL-3.0 |
-| **[Logseq](https://github.com/logseq/logseq)** | ניהול ידע ותוכן קוד-פתוח לחוקרים ועורכי דין | ⭐ 42k | AGPL-3.0 |
-| **[Obsidian](https://github.com/obsidianmd/obsidian-releases)** | בסיס ידע אישי מבוסס Markdown, נפוץ בקרב אנשי מקצוע משפטיים | ⭐ 16k | חינמי |
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[AssemblyLine](https://github.com/SuffolkLITLab/docassemble-AssemblyLine)** 🇺🇸 | ערכת כלים לאוטומציה של טפסי בית משפט ב-docassemble | ארצות הברית | MIT |
+| **[Blawx](https://github.com/Lexpedite/blawx)** | סביבה חזותית לכללים כקוד *(commit אחרון: 2024)* | עולמי | MIT |
+| **[Catala](https://github.com/CatalaLang/catala)** | שפת תכנות ליישום נאמן של חוקים | עולמי | Apache-2.0 |
+| **[Clarvia](https://github.com/clarvia-org/clarvia-graph)** 🌍 | רשימות פעולה והנחיות לאחר פטירה, עם מועדים משפטיים מגובי מקורות, על בסיס גרף ידע | עולמי | EUPL-1.2 |
+| **[docassemble](https://github.com/jhpyle/docassemble)** | מערכת מומחה לראיונות מודרכים ולהרכבת מסמכים | עולמי | MIT |
+| **[elder-fraud-toolkit](https://github.com/stepuplaw/elder-fraud-toolkit)** 🇺🇸 | יצירת מכתבי הקפאת אשראי בדפדפן לשלוש לשכות האשראי בארצות הברית, כולל מסלול ייפוי כוח ואפוטרופסות | ארצות הברית | MIT |
+| **[LEOS](https://code.europa.eu/leos/core)** 🇪🇺 | פלטפורמה לניסוח חקיקה בפורמט Akoma Ntoso XML | האיחוד האירופי | EUPL-1.2 |
+| **[micar-whitepaper-linter](https://github.com/sebastianfoerste/micar-whitepaper-linter)** 🇪🇺 | חובות הגילוי שבנספחים I-III ל-MiCAR כבדיקות דטרמיניסטיות עם הפניות מדויקות | האיחוד האירופי | MIT |
+| **[OpenFisca](https://github.com/openfisca/openfisca-core)** | מנוע למידול חקיקת מס וקצבאות | עולמי | AGPL-3.0 |
+| **[python-docx-template](https://github.com/elapouya/python-docx-template)** | תבניות מבוססות Jinja2 ליצירת מסמכי Word | עולמי | LGPL-2.1 |
+
+</div>
+
+---
+
+## חתימה דיגיטלית
+
+*פלטפורמות חתימה אלקטרונית בקוד פתוח*
+
+<div dir="rtl">
+
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[Documenso](https://github.com/documenso/documenso)** | חלופה ל-DocuSign לאירוח עצמי | עולמי | AGPL-3.0 |
+| **[DocuSeal](https://github.com/docusealco/docuseal)** | פלטפורמה למילוי ולחתימה על מסמכים | עולמי | AGPL-3.0 |
+| **[OpenSign](https://github.com/OpenSignLabs/OpenSign)** | חלופה ל-DocuSign עם אירוח עצמי | עולמי | AGPL-3.0 (חלקים ברישיון נפרד) |
+| **[sign-cli](https://github.com/DrBaher/sign-cli)** | חתימה על PDF ללא חיבור לרשת, משורת הפקודה או דרך MCP, עם אימות ויומן ביקורת | עולמי | MIT |
+
+</div>
+
+---
+
+## גילוי אלקטרוני ותביעות
+
+*עיבוד, בדיקה ותיוג של ראיות*
+
+<div dir="rtl">
+
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[Apache Tika](https://github.com/apache/tika)** | חילוץ טקסט ומטא-דאטה מיותר מ-1000 סוגי קבצים | עולמי | Apache-2.0 |
+| **[doccano](https://github.com/doccano/doccano)** | תיוג טקסט לנתוני אימון ב-NLP | עולמי | MIT |
+| **[FreeEed](https://github.com/shmsoft/FreeEed)** | עיבוד eDiscovery: ‏OCR, אינדוקס ומטא-דאטה | עולמי | Apache-2.0 |
+| **[Label Studio](https://github.com/HumanSignal/label-studio)** | תיוג נתונים, מתאים גם לתיוג מסמכים משפטיים | עולמי | Apache-2.0 |
+
+</div>
+
+---
+
+## ספריות NLP ומודלים משפטיים
+
+*מודלי שפה וספריות שנבנו לטקסט משפטי*
+
+<div dir="rtl">
+
+| **פרויקט** | **מה הוא עושה** | **תחום שיפוט** | **רישיון** |
+|---|---|---|---|
+| **[Blackstone](https://github.com/ICLRandD/Blackstone)** | צינור spaCy לטקסט משפטי ארוך *(commit אחרון: 2021)* | עולמי | Apache-2.0 |
+| **[InLegalBERT](https://github.com/Law-AI/pretraining-bert)** 🇮🇳 | מודלי BERT ומתכוני אימון לדין ההודי | הודו | MIT |
+| **[LEGAL-BERT](https://huggingface.co/nlpaueb/legal-bert-base-uncased)** | מודלי BERT לחוזים, לפסיקת בית הדין האירופי לזכויות אדם ולדין האיחוד האירופי | האיחוד האירופי / עולמי | CC-BY-SA-4.0 |
+| **[Legal-HeBERT](https://github.com/avichaychriqui/Legal-HeBERT)** 🇮🇱 | מודל BERT לטקסט משפטי וחקיקתי בעברית | ישראל | GPL-3.0 |
+| **[LeXLMs](https://github.com/coastalcph/lexlms)** | קורפוסים ומשימות בחינה למודלי שפה משפטיים | רב-לשוני | לא צוין |
+| **[LexNLP](https://github.com/LexPredict/lexpredict-lexnlp)** | חילוץ מידע מטקסט משפטי ב-Python‏ *(commit אחרון: 2023)* | עולמי | AGPL-3.0 |
 
 </div>
 
@@ -348,41 +258,60 @@
 
 ## מאגרי נתונים ומדדים
 
-*נתוני אימון איכותיים ומדדי הערכה לפיתוח בינה מלאכותית משפטית*
+*נתוני אימון והערכה לבינה מלאכותית משפטית*
 
 <div dir="rtl">
 
-| **מאגר נתונים** | **סוג תוכן** | **כיסוי** | **קנה מידה** | **הטוב ביותר עבור** |
-|------------------|--------------|-----------|---------------|---------------------|
-| **[Pile of Law](https://github.com/Breakend/PileOfLaw)** 🇺🇸 | טקסטים משפטיים/מנהליים | ממוקד אמריקאי | ![Large](https://img.shields.io/badge/scale-large-green) | אימון מודלי שפה |
-| **[MultiLegalPile](https://huggingface.co/datasets/joelniklaus/Multi_Legal_Pile)** 🌍 | קורפוס משפטי רב-לשוני | 24 שפות | ![Massive](https://img.shields.io/badge/scale-massive-darkgreen) | מודלים רב-לשוניים |
-| **[LexGLUE](https://github.com/coastalcph/lex-glue)** 🇪🇺🇺🇸 | מדד רב-משימתי | EU/US/רב | ![Medium](https://img.shields.io/badge/scale-medium-blue) | הערכת NLU משפטי |
-| **[LEXTREME](https://arxiv.org/html/2301.13126v3)** 🌍 | משימות משפטיות רב-לשוניות | 24 שפות | ![Large](https://img.shields.io/badge/scale-large-green) | הערכה חוצת שפות |
-| **[LegalBench](https://github.com/HazyResearch/legalbench)** | משימות חשיבה משפטית | עולמי | ![Comprehensive](https://img.shields.io/badge/scale-comprehensive-purple) | חשיבה משפטית LLM |
-| **[LegalBench-RAG](https://github.com/zeroentropy-ai/legalbenchrag)** | מדד איחזור חוזים | עולמי | ![Focused](https://img.shields.io/badge/scale-focused-orange) | הערכת מערכות RAG |
-| **[CUAD](https://github.com/TheAtticusProject/cuad)** | הערות סעיפי חוזה | עולמי | ![Specialized](https://img.shields.io/badge/scale-specialized-lightblue) | הבנת חוזים |
-| **[CaseHOLD](https://github.com/reglab/casehold)** 🇺🇸 | ניתוח פסיקות | ארצות הברית | ![Targeted](https://img.shields.io/badge/scale-targeted-yellow) | חשיבה משפטית |
-| **[ivrit.ai datasets](https://github.com/ivrit-ai/ivrit.ai)** 🇮🇱 | פלטפורמה ליצירת מאגרי נתוני דיבור עברית | ישראל | ![Platform](https://img.shields.io/badge/type-platform-orange) | אימון מודלים עבריים |
-| **[crowd-transcribe-v5](https://huggingface.co/datasets/ivrit-ai/crowd-transcribe-v5)** 🇮🇱 | מאגר נתוני דיבור עברית עם 388 שעות נתונים מתומללים | ישראל | ![Large](https://img.shields.io/badge/scale-large-green) | מודלי דיבור עברית |
+| **מאגר** | **תוכן** | **כיסוי** | **מתאים במיוחד ל** |
+|---|---|---|---|
+| **[CaseHOLD](https://github.com/reglab/casehold)** 🇺🇸 | הלכות מתוך פסקי דין, כולל תוצאות בסיס | ארצות הברית | חשיבה משפטית |
+| **[crowd-transcribe-v5](https://huggingface.co/datasets/ivrit-ai/crowd-transcribe-v5)** 🇮🇱 | 388 שעות דיבור מתומלל בעברית | ישראל | מודלי דיבור בעברית |
+| **[CUAD](https://github.com/The-Atticus-Project/cuad)** | תיוג סעיפי חוזה, כולל קוד | עולמי | הבנת חוזים |
+| **[ivrit.ai datasets](https://github.com/ivrit-ai/ivrit.ai)** 🇮🇱 | פלטפורמה ליצירת מאגרי דיבור בעברית | ישראל | אימון מודלים בעברית |
+| **[LegalBench](https://github.com/HazyResearch/legalbench)** | משימות של חשיבה משפטית | עולמי | חשיבה משפטית של מודלי שפה |
+| **[LegalBench-RAG](https://github.com/zeroentropy-ai/legalbenchrag)** | מדד לאחזור מחוזים | עולמי | הערכת מערכות RAG |
+| **[LexGLUE](https://github.com/coastalcph/lex-glue)** 🇪🇺🇺🇸 | מדד רב-משימתי | האיחוד האירופי / ארצות הברית | הבנת שפה משפטית |
+| **[LEXTREME](https://arxiv.org/html/2301.13126v3)** 🌍 | משימות משפטיות רב-לשוניות | 24 שפות | הערכה חוצת שפות |
+| **[MultiLegalPile](https://huggingface.co/datasets/joelniklaus/Multi_Legal_Pile)** 🌍 | קורפוס משפטי רב-לשוני | 24 שפות | מודלים רב-לשוניים |
+| **[Pile of Law](https://github.com/Breakend/PileOfLaw)** 🇺🇸 | טקסטים משפטיים ומנהליים | ארצות הברית | אימון מודלי שפה |
 
 </div>
 
 ---
 
-## אינטליגנציה מסמכים כללית (שימושית למשפטי)
+## אבני בניין כלליות
 
-*לא ספציפי למשפט, אבל נמצא בשימוש נרחב בצינורות בינה מלאכותית משפטית לעיבוד מסמכים*
+*לא ייעודיות למשפט, אך שימושיות בפרויקטים משפטיים. הרשימה קצרה במכוון.*
 
 <div dir="rtl">
 
-| **פרויקט** | **התמחות** | **סוגי קלט** | **ביצועים** |
-|-------------|-------------|--------------|--------------|
-| **[GROBID](https://github.com/kermitt2/grobid)** | חילוץ מבנה מסמכים באמצעות למידת מכונה | PDF → TEI/XML | ![High](https://img.shields.io/badge/accuracy-high-green) |
-| **[Unstructured](https://github.com/Unstructured-IO/unstructured)** | עיבוד מקדים לצינורות RAG | PDF/Office/HTML | ![Versatile](https://img.shields.io/badge/type-versatile-blue) |
-| **[Layout Parser](https://github.com/Layout-Parser/layout-parser)** | זיהוי פריסה באמצעות למידה עמוקה | פורמטים מרובים | ![Advanced](https://img.shields.io/badge/tech-advanced-purple) |
-| **[Docling](https://github.com/docling-project/docling)** | ניתוח מסמכים מודרני | PDF/DOCX/PPTX/HTML | ![Modern](https://img.shields.io/badge/approach-modern-lightgreen) |
-| **[Nougat](https://github.com/facebookresearch/nougat)** | OCR עצבי למסמכים אקדמיים | PDFs אקדמיים | ![Specialized](https://img.shields.io/badge/focus-specialized-orange) |
-| **[Marker](https://github.com/datalab-to/marker)** | המרה מהירה של PDF ל-Markdown | PDF | ![Fast](https://img.shields.io/badge/speed-fast-brightgreen) |
+| **פרויקט** | **מה הוא עושה** | **שימוש** | **רישיון** |
+|---|---|---|---|
+| **[CrewAI](https://github.com/crewAIInc/crewAI)** | תשתית לסוכני AI מבוססי תפקידים | AI ו-RAG | MIT |
+| **[Docling](https://github.com/docling-project/docling)** | ניתוח של PDF, ‏DOCX, ‏PPTX ו-HTML | מסמכים ו-OCR | MIT |
+| **[ExifTool](https://github.com/exiftool/exiftool)** | קריאה וכתיבה של מטא-דאטה בקבצים | מסמכים ו-OCR | GPL-3.0 |
+| **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** | מימוש מהיר יותר של Whisper | תמלול | MIT |
+| **[Haystack](https://github.com/deepset-ai/haystack)** | צינורות לחיפוש במסמכים ולמענה על שאלות | AI ו-RAG | Apache-2.0 |
+| **[Hugging Face Transformers](https://github.com/huggingface/transformers)** | ערכת כלים להרצה ולכוונון של מודלי transformer | NLP | Apache-2.0 |
+| **[ivrit.ai Whisper Turbo](https://huggingface.co/ivrit-ai/whisper-large-v3-turbo-ct2)** 🇮🇱 | מודל Whisper מכוונן לעברית | תמלול | Apache-2.0 |
+| **[LangChain](https://github.com/langchain-ai/langchain)** | תשתית ליישומי LLM ולסוכנים | AI ו-RAG | MIT |
+| **[LlamaIndex](https://github.com/run-llama/llama_index)** | תשתית נתונים ליישומי LLM על מסמכים | AI ו-RAG | MIT |
+| **[Logseq](https://github.com/logseq/logseq)** | ניהול ידע עם דגש על פרטיות | רשימות | AGPL-3.0 |
+| **[markitdown](https://github.com/microsoft/markitdown)** | המרת PDF, ‏DOCX, ‏PPTX ועוד ל-Markdown | מסמכים ו-OCR | MIT |
+| **[Microsoft Agent Framework](https://github.com/microsoft/agent-framework)** | תשתית לריבוי סוכנים; מחליפה את AutoGen שהועבר לארכיון | AI ו-RAG | MIT |
+| **[Notesnook](https://github.com/streetwriters/notesnook)** | פתקים בהצפנה מקצה לקצה | רשימות | GPL-3.0 |
+| **[OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF)** | הוספת שכבת טקסט לחיפוש בקובצי PDF סרוקים | מסמכים ו-OCR | MPL-2.0 |
+| **[Ollama](https://github.com/ollama/ollama)** | הרצת מודלי שפה באופן מקומי, שימושי למסמכים חסויים | AI ו-RAG | MIT |
+| **[paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** | ניהול מסמכים באירוח עצמי | מסמכים ו-OCR | GPL-3.0 |
+| **[pdfplumber](https://github.com/jsvine/pdfplumber)** | חילוץ טקסט, טבלאות ומטא-דאטה מקובצי PDF | מסמכים ו-OCR | MIT |
+| **[pgvector](https://github.com/pgvector/pgvector)** | הרחבת חיפוש וקטורי ל-PostgreSQL | AI ו-RAG | PostgreSQL |
+| **[Qdrant](https://github.com/qdrant/qdrant)** | מסד נתונים וקטורי לחיפוש סמנטי | AI ו-RAG | Apache-2.0 |
+| **[Sentence Transformers](https://github.com/huggingface/sentence-transformers)** | ייצוגי טקסט וקטוריים לחיפוש סמנטי | NLP | Apache-2.0 |
+| **[spaCy](https://github.com/explosion/spaCy)** | NLP ברמה תעשייתית ב-Python | NLP | MIT |
+| **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** | ארגז כלים ל-PDF באירוח עצמי | מסמכים ו-OCR | MIT (חלקים קנייניים) |
+| **[Tesseract](https://github.com/tesseract-ocr/tesseract)** | מנוע OCR התומך ביותר מ-100 שפות | מסמכים ו-OCR | Apache-2.0 |
+| **[Whisper](https://github.com/openai/whisper)** | זיהוי דיבור רב-לשוני | תמלול | MIT |
+| **[WhisperX](https://github.com/m-bain/whisperX)** | Whisper עם חותמות זמן למילים וזיהוי דוברים | תמלול | BSD-2-Clause |
 
 </div>
 
@@ -390,18 +319,18 @@
 
 ## למידה, קהילות ואוספים
 
-*קהילות ומשאבי למידה חיוניים למקצוענים בתחום הבינה המלאכותית המשפטית*
+*איפה ללמוד עוד ולהכיר אנשים בתחום*
 
 <div dir="rtl">
 
-| **משאב** | **התמקדות** | **גודל קהילה** | **רמת פעילות** |
-|-----------|-------------|----------------|-----------------|
-| **[Free Law Project](https://github.com/freelawproject)** | מערכת אקולוגית של נתונים משפטיים פתוחים | ![Large](https://img.shields.io/badge/size-large-green) | ![Very Active](https://img.shields.io/badge/activity-very_active-brightgreen) |
-| **[Awesome Legal NLP](https://github.com/maastrichtlawtech/awesome-legal-nlp)** | מחקר אקדמי מאוצר | ![Medium](https://img.shields.io/badge/size-medium-blue) | ![Active](https://img.shields.io/badge/activity-active-green) |
-| **[Legal ML Datasets](https://github.com/neelguha/legal-ml-datasets)** | אוסף מקיף של מאגרי נתונים ומשימות למידת מכונה משפטית | ![Large](https://img.shields.io/badge/size-large-green) | ![Active](https://img.shields.io/badge/activity-active-green) |
-| **[EOLE Conference](https://eolevent.eu)** 🇪🇺 | אירוע החוק הפתוח והתוכנה החופשית האירופי | ![Medium](https://img.shields.io/badge/size-medium-blue) | ![Annual](https://img.shields.io/badge/activity-annual-orange) |
-| **[Awesome Legal Data](https://github.com/openlegaldata/awesome-legal-data)** | רשימה מאוצרת של כלים קוד-פתוח לתעשייה המשפטית | ![Medium](https://img.shields.io/badge/size-medium-blue) | ![Active](https://img.shields.io/badge/activity-active-green) |
-| **[Stanford CodeX FutureLaw](https://law.stanford.edu/codex-the-stanford-center-for-legal-informatics/)** | כנס לגל-טק שנתי וקהילה מבית הספר למשפטים של סטנפורד | ![Large](https://img.shields.io/badge/size-large-green) | ![Annual](https://img.shields.io/badge/activity-annual-orange) |
+| **משאב** | **התמקדות** | **סוג** |
+|---|---|---|
+| **[Awesome Legal Data](https://github.com/openlegaldata/awesome-legal-data)** | מאגרי נתונים ומשאבים לעיבוד טקסט משפטי | רשימה |
+| **[Awesome Legal NLP](https://github.com/maastrichtlawtech/awesome-legal-nlp)** | מחקר ב-NLP משפטי | רשימה |
+| **[EOLE Conference](https://eolevent.eu)** 🇪🇺 | כנס אירופי למשפט קוד פתוח ותוכנה חופשית | כנס |
+| **[Free Law Project](https://github.com/freelawproject)** 🇺🇸 | נתונים ותוכנה משפטיים פתוחים | ארגון |
+| **[Legal ML Datasets](https://github.com/neelguha/legal-ml-datasets)** | מאגרי נתונים ומשימות ללמידת מכונה משפטית | רשימה |
+| **[Stanford CodeX](https://law.stanford.edu/codex-the-stanford-center-for-legal-informatics/)** 🇺🇸 | מרכז לאינפורמטיקה משפטית; מארח את כנס FutureLaw | מרכז מחקר |
 
 </div>
 
@@ -409,57 +338,7 @@
 
 ## תרומה
 
-נשמח לעזרתכם להפוך את הרשימה הזו לטובה עוד יותר! כך תוכלו לתרום:
-
-### הנחיות הגשה
-
-**חובה:**
-- קוד פתוח עם רישיון מאושר OSI
-- תיעוד ו-README ברורים
-- תחזוקה פעילה (commits בתוך 12 חודשים)
-- רלוונטיות ברורה לזרימות עבודה משפטיות
-
-**רצוי:**
-- אימוץ קהילתי (כוכבי GitHub)
-- דוגמאות שימוש מסחרי
-- בדיקות ו-CI/CD
-- מדדי ביצועים
-
-### איך להגיש
-
-1. **Fork** את המאגר הזה
-2. **הוסף** את הפרויקט שלך בקטע המתאים (סדר אלפביתי)
-3. **כלול**: שם, תיאור בשורה אחת, קישור/ים ראשיים, דגל שיפוט אם רלוונטי
-4. **בדוק** את הקישורים והעיצוב שלך
-5. **הגש** pull request עם תיאור ברור
-
-### בדיקות איכות אופציונליות
-
-```bash
-# בודק קישורים
-npx lychee --no-progress --accept 200,999 README.md
-
-# לינטר רשימת awesome  
-npx awesome-lint
-```
-
----
-
-## מדיניות אוצרות
-
-<div dir="rtl">
-
-| **אנחנו כוללים** | **אנחנו לא כוללים** |
-|-------------------|---------------------|
-| פרויקטי קוד פתוח בלבד | פלטפורמות SaaS סגורות |
-| היקף עולמי (עם תיוג שיפוט) | כלים פנימיים/פרטיים |
-| כלים מוכנים לשימוש מסחרי | מאגרים ניסיוניים נטושים |
-| מאגרי נתונים/מדדים איכותיים | נתונים איכות נמוכה או כפולים |
-| קהילות פעילות ומכובדות | קהילות לא פעילות או מזיקות |
-
-</div>
-
-**איכות קודמת:** אנו מעדיפים פרויקטים מתוחזקים היטב עם תיעוד טוב ושימוש בעולם האמיתי על פני כיסוי מקיף.
+הצעות יתקבלו בברכה. כללי ההכללה ומבנה הרשומה מפורטים ב-[CONTRIBUTING.md](CONTRIBUTING.md) (באנגלית). לאחר הקריאה, פתחו pull request.
 
 ---
 
