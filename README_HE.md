@@ -140,16 +140,16 @@
 
 | **כישור** | **מה הוא עושה** |
 |---|---|
-| **[legal-risk-assessment](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment)** | מטריצת סיכונים חומרה × סבירות עם קריטריוני הסלמה |
-| **[review-contract](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract)** | בדיקת חוזה מול playbook משא ומתן; מייצר שינויי נוסח |
-| **[triage-nda](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda)** | מיון NDA מהיר → ניתוב ירוק / צהוב / אדום |
+| **[brief](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief)** | תדריך משפטי יומי חוצה אימייל, יומן וחוזים |
 | **[compliance-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/compliance-check)** | מזהה רגולציות רלוונטיות ואישורים נדרשים |
 | **[compliance-tracking](https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/compliance-tracking)** | בדיקת GDPR/CCPA/DPA, בקשות נושאי מידע, ניטור רגולטורי |
 | **[legal-response](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-response)** | תגובות תבניתיות להקפאות ליטיגציה, צווים, בקשות מידע |
-| **[vendor-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check)** | תצוגה מאוחדת של הסכמי ספקים + מעקב דדליינים |
-| **[signature-request](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/signature-request)** | רשימת בדיקה טרום-חתימה + ניתוב חתימה אלקטרונית |
-| **[brief](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief)** | תדריך משפטי יומי חוצה אימייל, יומן וחוזים |
+| **[legal-risk-assessment](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment)** | מטריצת סיכונים חומרה × סבירות עם קריטריוני הסלמה |
 | **[meeting-briefing](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/meeting-briefing)** | תדריך מובנה טרום-פגישה למשא ומתן/בדיקות ציות |
+| **[review-contract](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract)** | בדיקת חוזה מול playbook משא ומתן; מייצר שינויי נוסח |
+| **[signature-request](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/signature-request)** | רשימת בדיקה טרום-חתימה + ניתוב חתימה אלקטרונית |
+| **[triage-nda](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda)** | מיון NDA מהיר → ניתוב ירוק / צהוב / אדום |
+| **[vendor-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check)** | תצוגה מאוחדת של הסכמי ספקים + מעקב דדליינים |
 
 </div>
 
@@ -171,8 +171,8 @@
 
 | **כישור** | **מה הוא עושה** |
 |---|---|
-| **[pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** | חילוץ טקסט/טבלאות, יצירה, מיזוג/פיצול ומילוי טפסי PDF |
 | **[docx](https://github.com/anthropics/skills/tree/main/skills/docx)** | יצירה, קריאה, עריכת מסמכי Word עם עיצוב ותבניות |
+| **[pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** | חילוץ טקסט/טבלאות, יצירה, מיזוג/פיצול ומילוי טפסי PDF |
 | **[pptx](https://github.com/anthropics/skills/tree/main/skills/pptx)** | יצירה ועריכה של מצגות PowerPoint באופן תכנותי |
 | **[xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)** | יצירה, עריכה וניתוח גיליונות אלקטרוניים עם נוסחאות ותרשימים |
 
