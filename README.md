@@ -93,10 +93,12 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 
 | **Project** | **What it does** | **Jurisdiction** | **License** |
 |---|---|---|---|
+| **[Aturio Regional Law Readers](https://github.com/Aturio/aturio-readers)** 🇸🇬🇲🇾🇧🇳🇱🇰 | Open legislation and judgment readers ([laws.sg](https://laws.sg), [mylaw.my](https://mylaw.my), [bruneilaws.com](https://bruneilaws.com), [srilaws.com](https://srilaws.com)) with hosted remote MCP servers | SG, MY, BN, LK | AGPL-3.0 |
 | **[contract-ops-mcp](https://github.com/DrBaher/contract-ops-mcp)** | Exposes nine local contract tools to AI agents: extract, draft, lint, compare, review and more | Global | MIT |
 | **[intake-triage-mcp](https://github.com/granolacowboy/intake-triage-mcp)** | Deterministic legal intake triage: practice-area lookup, conflict-screening gate, evaluation harness | Global | Apache-2.0 |
 | **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** 🇰🇷 | Korean statutes, precedents and regulations, with citation checking against the official source | South Korea | MIT |
 | **[OpenCaseLaw](https://github.com/jonashertner/opencaselaw)** 🇨🇭 | Swiss case law and legislation with a citation graph, via MCP, REST and bulk download | Switzerland | MIT; data CC0 |
+| **[Pasal.id](https://github.com/Aturio/pasal-id-mcp)** 🇮🇩 | 200,000+ Indonesian national & regional regulations and Constitutional Court decisions ([pasal.id](https://pasal.id)) with hosted remote MCP server | Indonesia | AGPL-3.0 |
 
 ---
 
