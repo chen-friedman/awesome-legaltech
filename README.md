@@ -37,7 +37,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [AI Agent Skills for Legal Work](#ai-agent-skills-for-legal-work) | 16 |
 | [Document Assembly & Rules-as-Code](#document-assembly--rules-as-code) | 10 |
 | [Document Signing](#document-signing) | 4 |
-| [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
+| [E-Discovery & Litigation](#e-discovery--litigation) | 5 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
 | [Datasets & Benchmarks](#datasets--benchmarks) | 10 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
@@ -190,6 +190,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[doccano](https://github.com/doccano/doccano)** | Text annotation for NLP training data | Global | MIT |
 | **[FreeEed](https://github.com/shmsoft/FreeEed)** | eDiscovery processing: OCR, indexing and metadata | Global | Apache-2.0 |
 | **[Label Studio](https://github.com/HumanSignal/label-studio)** | Data labeling, usable for legal document annotation | Global | Apache-2.0 |
+| **[Sophon MCP & PDF Redaction Audit](https://github.com/Sophon-LLC/sophon-mcp)** | Offline CLI, MCP server, GitHub Action, and pre-commit hook that audits PDFs for failed redactions, metadata leaks, and incremental-save history before disclosure | Global | MIT |
 
 ---
 
