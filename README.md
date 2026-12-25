@@ -39,7 +39,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Document Signing](#document-signing) | 4 |
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
-| [Datasets & Benchmarks](#datasets--benchmarks) | 10 |
+| [Datasets & Benchmarks](#datasets--benchmarks) | 11 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
 | [Learning, Communities & Curations](#learning-communities--curations) | 6 |
 
@@ -218,6 +218,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[crowd-transcribe-v5](https://huggingface.co/datasets/ivrit-ai/crowd-transcribe-v5)** 🇮🇱 | 388 hours of transcribed Hebrew speech | Israel | Hebrew speech models |
 | **[CUAD](https://github.com/The-Atticus-Project/cuad)** | Contract clause annotations, with code | Global | Contract understanding |
 | **[ivrit.ai datasets](https://github.com/ivrit-ai/ivrit.ai)** 🇮🇱 | Hebrew speech dataset creation platform | Israel | Hebrew model training |
+| **[KanoonGPT Indian Case Laws](https://huggingface.co/datasets/KanoonGPT/indian-case-laws)** 🇮🇳 | 17.1M Indian case-law records from the Supreme Court and 25 High Courts (1950–2026), in Parquet; Apache-2.0 | India | Legal language model training |
 | **[LegalBench](https://github.com/HazyResearch/legalbench)** | Legal reasoning tasks | Global | LLM legal reasoning |
 | **[LegalBench-RAG](https://github.com/zeroentropy-ai/legalbenchrag)** | Contract retrieval benchmark | Global | RAG evaluation |
 | **[LexGLUE](https://github.com/coastalcph/lex-glue)** 🇪🇺🇺🇸 | Multi-task benchmark | EU / US | Legal language understanding |
