@@ -42,7 +42,7 @@
 | [גילוי אלקטרוני ותביעות](#גילוי-אלקטרוני-ותביעות) | 4 |
 | [ספריות NLP ומודלים משפטיים](#ספריות-nlp-ומודלים-משפטיים) | 6 |
 | [מאגרי נתונים ומדדים](#מאגרי-נתונים-ומדדים) | 10 |
-| [אבני בניין כלליות](#אבני-בניין-כלליות) | 25 |
+| [אבני בניין כלליות](#אבני-בניין-כלליות) | 26 |
 | [למידה, קהילות ואוספים](#למידה-קהילות-ואוספים) | 6 |
 
 </div>
@@ -306,6 +306,7 @@
 | **[pdfplumber](https://github.com/jsvine/pdfplumber)** | חילוץ טקסט, טבלאות ומטא-דאטה מקובצי PDF | מסמכים ו-OCR | MIT |
 | **[pgvector](https://github.com/pgvector/pgvector)** | הרחבת חיפוש וקטורי ל-PostgreSQL | AI ו-RAG | PostgreSQL |
 | **[Qdrant](https://github.com/qdrant/qdrant)** | מסד נתונים וקטורי לחיפוש סמנטי | AI ו-RAG | Apache-2.0 |
+| **[ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)** | חילוץ שדות לפי סכמה שמגדירים מ-PDF, מסריקות ומקובצי Office, עם העמוד והמיקום של רוב הערכים | מסמכים ו-OCR | Apache-2.0 |
 | **[Sentence Transformers](https://github.com/huggingface/sentence-transformers)** | ייצוגי טקסט וקטוריים לחיפוש סמנטי | NLP | Apache-2.0 |
 | **[spaCy](https://github.com/explosion/spaCy)** | NLP ברמה תעשייתית ב-Python | NLP | MIT |
 | **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** | ארגז כלים ל-PDF באירוח עצמי | מסמכים ו-OCR | MIT (חלקים קנייניים) |

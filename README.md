@@ -40,7 +40,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
 | [Datasets & Benchmarks](#datasets--benchmarks) | 10 |
-| [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
+| [General-Purpose Building Blocks](#general-purpose-building-blocks) | 26 |
 | [Learning, Communities & Curations](#learning-communities--curations) | 6 |
 
 ---
@@ -252,6 +252,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[pdfplumber](https://github.com/jsvine/pdfplumber)** | Extracts text, tables and metadata from PDFs | Documents & OCR | MIT |
 | **[pgvector](https://github.com/pgvector/pgvector)** | Vector search extension for PostgreSQL | AI & RAG | PostgreSQL |
 | **[Qdrant](https://github.com/qdrant/qdrant)** | Vector database for semantic search | AI & RAG | Apache-2.0 |
+| **[ReadAnyDoc](https://github.com/arpitpatel25/ReadAnyDoc)** | Extracts the fields of a schema you define from PDFs, scans and Office files, with the page and position of most values | Documents & OCR | Apache-2.0 |
 | **[Sentence Transformers](https://github.com/huggingface/sentence-transformers)** | Text embeddings for semantic search | NLP | Apache-2.0 |
 | **[spaCy](https://github.com/explosion/spaCy)** | Industrial-strength NLP in Python | NLP | MIT |
 | **[Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF)** | Self-hosted PDF toolbox | Documents & OCR | MIT (some parts proprietary) |
