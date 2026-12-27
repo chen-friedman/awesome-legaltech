@@ -35,11 +35,11 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Legal Research & Case Law Data/APIs](#legal-research--case-law-dataapis) | 9 |
 | [Legal MCP Servers & Agents](#legal-mcp-servers--agents) | 4 |
 | [AI Agent Skills for Legal Work](#ai-agent-skills-for-legal-work) | 16 |
-| [Document Assembly & Rules-as-Code](#document-assembly--rules-as-code) | 10 |
+| [Document Assembly & Rules-as-Code](#document-assembly--rules-as-code) | 11 |
 | [Document Signing](#document-signing) | 4 |
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
-| [Datasets & Benchmarks](#datasets--benchmarks) | 10 |
+| [Datasets & Benchmarks](#datasets--benchmarks) | 11 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
 | [Learning, Communities & Curations](#learning-communities--curations) | 6 |
 
@@ -160,6 +160,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[Clarvia](https://github.com/clarvia-org/clarvia-graph)** 🌍 | Bereavement checklists and guidance with source-backed legal deadlines, built on a knowledge graph | Global | EUPL-1.2 |
 | **[docassemble](https://github.com/jhpyle/docassemble)** | Expert-system platform for guided interviews and document assembly | Global | MIT |
 | **[elder-fraud-toolkit](https://github.com/stepuplaw/elder-fraud-toolkit)** 🇺🇸 | In-browser credit-freeze letters for all three US bureaus, including the POA/guardianship route | United States | MIT |
+| **[Indigo](https://github.com/laws-africa/indigo)** | Platform for managing, consolidating and publishing legislation in Akoma Ntoso XML | Global | LGPL-3.0 |
 | **[LEOS](https://code.europa.eu/leos/core)** 🇪🇺 | Legislative drafting platform using Akoma Ntoso XML | European Union | EUPL-1.2 |
 | **[micar-whitepaper-linter](https://github.com/sebastianfoerste/micar-whitepaper-linter)** 🇪🇺 | MiCAR Annex I-III disclosure duties as deterministic, pinpoint-cited checks | European Union | MIT |
 | **[OpenFisca](https://github.com/openfisca/openfisca-core)** | Engine for modelling tax and benefit legislation | Global | AGPL-3.0 |
@@ -217,6 +218,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[CaseHOLD](https://github.com/reglab/casehold)** 🇺🇸 | Case holdings, with task baselines | United States | Legal reasoning |
 | **[crowd-transcribe-v5](https://huggingface.co/datasets/ivrit-ai/crowd-transcribe-v5)** 🇮🇱 | 388 hours of transcribed Hebrew speech | Israel | Hebrew speech models |
 | **[CUAD](https://github.com/The-Atticus-Project/cuad)** | Contract clause annotations, with code | Global | Contract understanding |
+| **[Harvey LAB](https://github.com/harveyai/harvey-labs)** | Legal work tasks with documents and grading rubrics, plus a harness to run and score agents | Global | Evaluating legal AI agents |
 | **[ivrit.ai datasets](https://github.com/ivrit-ai/ivrit.ai)** 🇮🇱 | Hebrew speech dataset creation platform | Israel | Hebrew model training |
 | **[LegalBench](https://github.com/HazyResearch/legalbench)** | Legal reasoning tasks | Global | LLM legal reasoning |
 | **[LegalBench-RAG](https://github.com/zeroentropy-ai/legalbenchrag)** | Contract retrieval benchmark | Global | RAG evaluation |
