@@ -39,7 +39,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Document Signing](#document-signing) | 4 |
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
-| [Datasets & Benchmarks](#datasets--benchmarks) | 12 |
+| [Datasets & Benchmarks](#datasets--benchmarks) | 13 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
 | [Learning, Communities & Curations](#learning-communities--curations) | 7 |
 
@@ -227,6 +227,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[LEXTREME](https://arxiv.org/html/2301.13126v3)** 🌍 | Multilingual legal tasks | 24 languages | Cross-lingual evaluation |
 | **[MultiLegalPile](https://huggingface.co/datasets/joelniklaus/Multi_Legal_Pile)** 🌍 | Multilingual legal corpus | 24 languages | Multilingual models |
 | **[Pile of Law](https://github.com/Breakend/PileOfLaw)** 🇺🇸 | Legal and administrative texts | United States | Language model training |
+| **[State Notice Laws](https://github.com/mailmanapi/state-notice-laws)** 🇺🇸 | Deposit return, rent increase notice, final paycheck and rental repair laws, one row per state with the statute's words and a link (CC BY 4.0) | United States | Landlord-tenant and final pay questions |
 
 ---
 
