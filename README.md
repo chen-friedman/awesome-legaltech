@@ -41,7 +41,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
 | [Datasets & Benchmarks](#datasets--benchmarks) | 11 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
-| [Learning, Communities & Curations](#learning-communities--curations) | 6 |
+| [Learning, Communities & Curations](#learning-communities--curations) | 7 |
 
 ---
 
@@ -271,6 +271,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 |---|---|---|
 | **[Awesome Legal Data](https://github.com/openlegaldata/awesome-legal-data)** | Datasets and resources for legal text processing | List |
 | **[Awesome Legal NLP](https://github.com/maastrichtlawtech/awesome-legal-nlp)** | Legal NLP research | List |
+| **[Awesome Legaltech Israel](https://github.com/chen-friedman/awesome-legaltech-israel)** 🇮🇱 | Israeli law: legislation, court data, MCP servers, agent skills and Hebrew legal NLP | List |
 | **[EOLE Conference](https://eolevent.eu)** 🇪🇺 | European open source and free software law event | Conference |
 | **[Free Law Project](https://github.com/freelawproject)** 🇺🇸 | Open legal data and software | Organization |
 | **[Legal ML Datasets](https://github.com/neelguha/legal-ml-datasets)** | Legal machine learning datasets and tasks | List |
