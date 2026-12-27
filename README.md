@@ -99,6 +99,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[OpenCaseLaw](https://github.com/jonashertner/opencaselaw)** 🇨🇭 | Swiss case law and legislation with a citation graph, via MCP, REST and bulk download | Switzerland | MIT; data CC0 |
 
 ---
+| **[iptorch-mcp](https://github.com/NimoRotem/iptorch-mcp)** | Free no-key remote MCP server (`https://iptorch.com/mcp/open`) for full-text mechanical prior-art patent search across 7.2M US grants (1976+) and EP publications (Dec 1978+) with verbatim passages | US & EP | MIT |
 
 ## AI Agent Skills for Legal Work
 
