@@ -39,7 +39,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Document Signing](#document-signing) | 4 |
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
-| [Datasets & Benchmarks](#datasets--benchmarks) | 11 |
+| [Datasets & Benchmarks](#datasets--benchmarks) | 12 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
 | [Learning, Communities & Curations](#learning-communities--curations) | 7 |
 
@@ -220,7 +220,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[CUAD](https://github.com/The-Atticus-Project/cuad)** | Contract clause annotations, with code | Global | Contract understanding |
 | **[Harvey LAB](https://github.com/harveyai/harvey-labs)** | Legal work tasks with documents and grading rubrics, plus a harness to run and score agents | Global | Evaluating legal AI agents |
 | **[ivrit.ai datasets](https://github.com/ivrit-ai/ivrit.ai)** 🇮🇱 | Hebrew speech dataset creation platform | Israel | Hebrew model training |
-| **[KanoonGPT Indian Case Laws](https://huggingface.co/datasets/KanoonGPT/indian-case-laws)** 🇮🇳 | Structured case metadata for 17.1M Indian case-law records (Supreme Court + 25 High Courts, 1950–2026), in Parquet, with S3 source links to original judgment PDFs where available; not full judgment texts; CC BY 4.0 | India | Legal language model training |
+| **[KanoonGPT Indian Case Laws](https://huggingface.co/datasets/KanoonGPT/indian-case-laws)** 🇮🇳 | Metadata for 17.1M Supreme Court and High Court cases, with links to source judgments; not full texts (CC BY 4.0) | India | Case law search and analytics |
 | **[LegalBench](https://github.com/HazyResearch/legalbench)** | Legal reasoning tasks | Global | LLM legal reasoning |
 | **[LegalBench-RAG](https://github.com/zeroentropy-ai/legalbenchrag)** | Contract retrieval benchmark | Global | RAG evaluation |
 | **[LexGLUE](https://github.com/coastalcph/lex-glue)** 🇪🇺🇺🇸 | Multi-task benchmark | EU / US | Legal language understanding |
