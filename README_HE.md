@@ -43,7 +43,7 @@
 | [ספריות NLP ומודלים משפטיים](#ספריות-nlp-ומודלים-משפטיים) | 6 |
 | [מאגרי נתונים ומדדים](#מאגרי-נתונים-ומדדים) | 11 |
 | [אבני בניין כלליות](#אבני-בניין-כלליות) | 25 |
-| [למידה, קהילות ואוספים](#למידה-קהילות-ואוספים) | 6 |
+| [למידה, קהילות ואוספים](#למידה-קהילות-ואוספים) | 7 |
 
 </div>
 
@@ -329,6 +329,7 @@
 |---|---|---|
 | **[Awesome Legal Data](https://github.com/openlegaldata/awesome-legal-data)** | מאגרי נתונים ומשאבים לעיבוד טקסט משפטי | רשימה |
 | **[Awesome Legal NLP](https://github.com/maastrichtlawtech/awesome-legal-nlp)** | מחקר ב-NLP משפטי | רשימה |
+| **[Awesome Legaltech Israel](https://github.com/chen-friedman/awesome-legaltech-israel)** 🇮🇱 | הדין הישראלי: חקיקה, נתוני בתי משפט, שרתי MCP, סקילים לסוכנים ו-NLP משפטי בעברית | רשימה |
 | **[EOLE Conference](https://eolevent.eu)** 🇪🇺 | כנס אירופי למשפט קוד פתוח ותוכנה חופשית | כנס |
 | **[Free Law Project](https://github.com/freelawproject)** 🇺🇸 | נתונים ותוכנה משפטיים פתוחים | ארגון |
 | **[Legal ML Datasets](https://github.com/neelguha/legal-ml-datasets)** | מאגרי נתונים ומשימות ללמידת מכונה משפטית | רשימה |
