@@ -1,0 +1,29 @@
+name: Entries
+
+on:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 1 * *" # monthly
+
+permissions:
+  contents: read
+
+jobs:
+  entries:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Check new entries
+        if: github.event_name == 'pull_request'
+        run: |
+          git show HEAD^1:README.md > "$RUNNER_TEMP/base.md"
+          python3 .github/scripts/check_entries.py --base "$RUNNER_TEMP/base.md"
+      - name: Check every entry
+        if: github.event_name != 'pull_request'
+        run: python3 .github/scripts/check_entries.py --all

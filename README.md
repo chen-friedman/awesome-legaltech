@@ -118,16 +118,16 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 
 | **Skill** | **What it does** |
 |---|---|
-| **[legal-risk-assessment](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment)** | Severity × likelihood risk matrix with escalation criteria |
-| **[review-contract](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract)** | Contract review against negotiation playbook; generates redlines |
-| **[triage-nda](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda)** | Rapid NDA triage → GREEN / YELLOW / RED routing |
+| **[brief](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief)** | Daily legal briefing across email, calendar, and contracts |
 | **[compliance-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/compliance-check)** | Surfaces applicable regulations and required approvals |
 | **[compliance-tracking](https://github.com/anthropics/knowledge-work-plugins/tree/main/operations/skills/compliance-tracking)** | GDPR/CCPA/DPA review, data subject requests, regulatory monitoring |
 | **[legal-response](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-response)** | Templated responses to litigation holds, subpoenas, data requests |
-| **[vendor-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check)** | Consolidated view of vendor agreements + deadline tracking |
-| **[signature-request](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/signature-request)** | Pre-signature checklist + e-signature routing |
-| **[brief](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/brief)** | Daily legal briefing across email, calendar, and contracts |
+| **[legal-risk-assessment](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/legal-risk-assessment)** | Severity × likelihood risk matrix with escalation criteria |
 | **[meeting-briefing](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/meeting-briefing)** | Structured pre-meeting briefing for negotiations/compliance reviews |
+| **[review-contract](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/review-contract)** | Contract review against negotiation playbook; generates redlines |
+| **[signature-request](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/signature-request)** | Pre-signature checklist + e-signature routing |
+| **[triage-nda](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/triage-nda)** | Rapid NDA triage → GREEN / YELLOW / RED routing |
+| **[vendor-check](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal/skills/vendor-check)** | Consolidated view of vendor agreements + deadline tracking |
 
 ### Jurisdiction-Specific Skills
 
@@ -141,8 +141,8 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 
 | **Skill** | **What it does** |
 |---|---|
-| **[pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** | Extract text/tables, create, merge/split, and fill PDF forms |
 | **[docx](https://github.com/anthropics/skills/tree/main/skills/docx)** | Create, read, edit Word documents with formatting and templates |
+| **[pdf](https://github.com/anthropics/skills/tree/main/skills/pdf)** | Extract text/tables, create, merge/split, and fill PDF forms |
 | **[pptx](https://github.com/anthropics/skills/tree/main/skills/pptx)** | Create and edit PowerPoint presentations programmatically |
 | **[xlsx](https://github.com/anthropics/skills/tree/main/skills/xlsx)** | Create, edit, and analyze spreadsheets with formulas and charts |
 
