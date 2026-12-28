@@ -34,7 +34,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Contract & Document Analysis](#contract--document-analysis) | 7 |
 | [Legal Research & Case Law Data/APIs](#legal-research--case-law-dataapis) | 9 |
 | [Legal MCP Servers & Agents](#legal-mcp-servers--agents) | 4 |
-| [AI Agent Skills for Legal Work](#ai-agent-skills-for-legal-work) | 16 |
+| [AI Agent Skills for Legal Work](#ai-agent-skills-for-legal-work) | 17 |
 | [Document Assembly & Rules-as-Code](#document-assembly--rules-as-code) | 11 |
 | [Document Signing](#document-signing) | 4 |
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
@@ -134,6 +134,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **Skill** | **What it does** | **Jurisdiction** | **License** |
 |---|---|---|---|
 | **[direito-familiar-imobiliario](https://github.com/maiconfuhr/direito-familiar-imobiliario)** 🇧🇷 | Guides laypeople through Brazilian property regularization, divorce and inheritance (in Portuguese; law as of May 2026) | Brazil | MIT |
+| **[yurzashchitasvo-skill](https://github.com/yurzashchitasvo/yurzashchitasvo-skill)** 🇷🇺 | Guides AI assistants through Russian military and veterans' social-protection law using source-cited cards (in Russian) | Russia | Apache-2.0 (skill), CC BY 4.0 (cards) |
 
 ### Document Processing Skills
 
