@@ -31,7 +31,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 
 | **Section** | **Entries** |
 |---|---|
-| [Contract & Document Analysis](#contract--document-analysis) | 7 |
+| [Contract & Document Analysis](#contract--document-analysis) | 8 |
 | [Legal Research & Case Law Data/APIs](#legal-research--case-law-dataapis) | 9 |
 | [Legal MCP Servers & Agents](#legal-mcp-servers--agents) | 4 |
 | [AI Agent Skills for Legal Work](#ai-agent-skills-for-legal-work) | 16 |
@@ -63,6 +63,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[AI WorkDeck](https://github.com/AI-WorkDeck/aiworkdeck)** | Matter-based desktop workspace where AI edits arrive as Word tracked changes for approval | Global | AGPL-3.0 |
 | **[ContextGem](https://github.com/shcherbak-ai/contextgem)** | Framework for extracting structured data from contracts and other documents, with source references | Global | Apache-2.0 |
 | **[Docxodus](https://github.com/JSv4/Docxodus)** | Engine to render, edit, compare and redline DOCX files from .NET, the browser, Python or MCP | Global | MIT |
+| **[firm-bot](https://github.com/Mine-FNL/firm-bot)** | Local-first, citation-required RAG chat over a firm's contracts, PDFs and email, with a second local model flagging ungrounded claims | Global | MIT |
 | **[LawGlance](https://github.com/lawglance/lawglance)** | RAG-based AI legal assistant | Global | Apache-2.0 |
 | **[Mike](https://github.com/open-legal-products/mike)** | Self-hostable legal AI workspace: document review, drafting, US case law research and a Word add-in | Global | MIT |
 | **[OpenContracts](https://github.com/Open-Source-Legal/OpenContracts)** | Document platform for annotating, analyzing and querying collections of legal documents | Global | MIT |
