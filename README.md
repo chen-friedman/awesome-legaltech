@@ -33,7 +33,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 |---|---|
 | [Contract & Document Analysis](#contract--document-analysis) | 7 |
 | [Legal Research & Case Law Data/APIs](#legal-research--case-law-dataapis) | 9 |
-| [Legal MCP Servers & Agents](#legal-mcp-servers--agents) | 4 |
+| [Legal MCP Servers & Agents](#legal-mcp-servers--agents) | 5 |
 | [AI Agent Skills for Legal Work](#ai-agent-skills-for-legal-work) | 16 |
 | [Document Assembly & Rules-as-Code](#document-assembly--rules-as-code) | 11 |
 | [Document Signing](#document-signing) | 4 |
@@ -95,6 +95,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 |---|---|---|---|
 | **[contract-ops-mcp](https://github.com/DrBaher/contract-ops-mcp)** | Exposes nine local contract tools to AI agents: extract, draft, lint, compare, review and more | Global | MIT |
 | **[intake-triage-mcp](https://github.com/granolacowboy/intake-triage-mcp)** | Deterministic legal intake triage: practice-area lookup, conflict-screening gate, evaluation harness | Global | Apache-2.0 |
+| **[KontragentPro MCP](https://github.com/kontragentpro/kontragentpro-mcp)** 🇷🇺 | Russian company registers for counterparty due diligence: status, financial statements, insolvency, enforcement proceedings and sanctions by tax ID | Russia | MIT |
 | **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** 🇰🇷 | Korean statutes, precedents and regulations, with citation checking against the official source | South Korea | MIT |
 | **[OpenCaseLaw](https://github.com/jonashertner/opencaselaw)** 🇨🇭 | Swiss case law and legislation with a citation graph, via MCP, REST and bulk download | Switzerland | MIT; data CC0 |
 
