@@ -95,6 +95,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 |---|---|---|---|
 | **[contract-ops-mcp](https://github.com/DrBaher/contract-ops-mcp)** | Exposes nine local contract tools to AI agents: extract, draft, lint, compare, review and more | Global | MIT |
 | **[intake-triage-mcp](https://github.com/granolacowboy/intake-triage-mcp)** | Deterministic legal intake triage: practice-area lookup, conflict-screening gate, evaluation harness | Global | Apache-2.0 |
+| **[KontragentPro MCP](https://github.com/kontragentpro/kontragentpro-mcp)** 🇷🇺 | Russian company registers for counterparty due diligence: status, financial statements, insolvency, enforcement proceedings and sanctions by tax ID | Russia | MIT |
 | **[Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp)** 🇰🇷 | Korean statutes, precedents and regulations, with citation checking against the official source | South Korea | MIT |
 | **[OpenCaseLaw](https://github.com/jonashertner/opencaselaw)** 🇨🇭 | Swiss case law and legislation with a citation graph, via MCP, REST and bulk download | Switzerland | MIT; data CC0 |
 | **[Pasal.id](https://github.com/ilhamfp/pasal)** 🇮🇩 | Searchable Indonesian laws and regulations, with a web app, REST API and MCP server | Indonesia | AGPL-3.0 |
