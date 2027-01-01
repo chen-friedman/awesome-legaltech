@@ -39,7 +39,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | [Document Signing](#document-signing) | 4 |
 | [E-Discovery & Litigation](#e-discovery--litigation) | 4 |
 | [Legal NLP Libraries & Models](#legal-nlp-libraries--models) | 6 |
-| [Datasets & Benchmarks](#datasets--benchmarks) | 12 |
+| [Datasets & Benchmarks](#datasets--benchmarks) | 13 |
 | [General-Purpose Building Blocks](#general-purpose-building-blocks) | 25 |
 | [Learning, Communities & Curations](#learning-communities--curations) | 7 |
 
@@ -228,6 +228,7 @@ Inclusion is not an endorsement. Many projects are young, so test them before us
 | **[LEXTREME](https://arxiv.org/html/2301.13126v3)** 🌍 | Multilingual legal tasks | 24 languages | Cross-lingual evaluation |
 | **[MultiLegalPile](https://huggingface.co/datasets/joelniklaus/Multi_Legal_Pile)** 🌍 | Multilingual legal corpus | 24 languages | Multilingual models |
 | **[Pile of Law](https://github.com/Breakend/PileOfLaw)** 🇺🇸 | Legal and administrative texts | United States | Language model training |
+| **[US AI Laws Dataset](https://github.com/agrusan/us-ai-laws-dataset)** 🇺🇸 | Structured US state and federal AI legislation and regulation records with official source links, maintained by AI Threads (CC BY 4.0) | United States | Regulatory tracking and compliance research |
 
 ---
 
